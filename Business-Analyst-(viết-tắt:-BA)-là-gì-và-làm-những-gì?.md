@@ -29,3 +29,8 @@ Quy trình cơ bản và các đầu việc tổng quát của BA:
 ![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/b300a9e1-754b-4a5b-92c7-f0b2ff4b8eab)
 
 Cụ thể thì Business Analyst sẽ là người thực hiện chính xác các quy trình, mô hình trên.
+
+
+So sánh làm rõ giữa Product Owner và Business Analyst:
+
+![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/4bc4d0a1-57e5-4adb-9fc6-5031d69ddcf3)
