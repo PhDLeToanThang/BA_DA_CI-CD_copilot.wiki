@@ -138,3 +138,31 @@ Tóm lại kỹ năng mềm để cho chúng ta tiếp cận nghề BA chính l�
 ![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/43b7b3a2-68b2-4290-ab80-6fc0d70110f8)
 
 _Chốt lại cái hình ảnh: AI_Creators: Nghề BA là gì?_
+
+- Cách tiếp cận về kỹ năng cứng thì đa số ở sinh viên chỉ mới là tự tìm hiểu, cố gắng ứng dụng được nhiều nhất có thể khi đi thực tập.
+Đối với người đi làm thì do Danh nghiệp có trung tâm đào tạo và có các Chương trình tập huấn đầy đủ thì sẽ có nhiều cơ hội để nâng dần kiến thức và kỹ năng cứng, nhưng tôi viết như vậy không có ý so sánh "Con gà có trước hay Quả Trứng có trước" vì mọi thứ đều phải có điểm xuất phát.
+Ở thời tôi chỉ có Barcode thì sẽ không biết Qrcode là gì nhưng sẽ đều có nguyên lý chúng là phải số hoá và chuyển các dữ liệu tương tác được với các thiết bị phần cứng, Như vậy thời gian của tôi không có nhiều tài nguyên Resource, còn giờ chúng ta có quá nhiều Resource giúp các bạn nghiên cứu, tự nghiên cứu, tự tìm tòi, chúng từ miễn phí tới có phí và có trên mạng hoặc ở các thư viện sách... Nói như vậy để dồn quyết tâm học BA của các bạn vào việc có chịu bỏ thời gian công sức vào học BA hay không?
+
+- Hiện nay có rất nhiều nguồn tự học như: [Udemy](https://www.udemy.com/), [Pluralsight](https://www.pluralsight.com/), [Business Analyst vs Data Analyst | Business Analytics vs Data Analytics | Simplilearn](https://www.youtube.com/watch?v=FHiVbCjXczo), [HƯỚNG DẪN SỬ DỤNG GITHUB SIÊU DỄ HIỂU](https://www.youtube.com/watch?v=rtg6_QtEsYw),  CI-CD, Non-code, Low Code, BPMN.... còn quyết tâm và máu lửa hơn cứ để dành một ít vốn liếng đi học tại Trung tâm các Khoá đào tạo BA + DA + CI-CD là khá tuyệt vời cho mục tiêu cần đạt được.
+
+- Muốn chuẩn bị kiến thực về nghiệp vụ chỉ cần đăng ký TRIAL các hệ thống rồi vào trải nghiệm học hỏi miễn phí.
+Các hãng có sản phẩm về Quản trị tài chính "ERP", Quản lý và chăm sóc khách hàng "CRM", Quản lý Dịch vụ Kinh Doanh "Sales"...
+* [Microsoft Dynamics 365](http://trials.dynamics.com/)
+* [Salesforce](https://www.salesforce.com/form/signup/freetrial-sales/)
+* [Oracle](https://cloud.oracle.com/trial)
+* [SAP](https://www.sap.com/products/free-trials.html)
+* Quản lý Chuỗi sản xuất, phân phối và cung ứng [SCM](https://ofbiz.apache.org/ofbiz-demos.html)
+* Sàn giao dịch điện tử [Shop e-commerce](https://www.nopcommerce.com/vi/case-studies)
+
+Nói tóm lại, nhiều ngành nghề có thể liên quan tới các côn việc có BA tham gia như:
+1. - Viết bài, tạp chí, tin hoạt động Doanh nghiệp cần phân tích số liệu từ BA
+1. - MC dẫn chương trình TV / một Channel có trên mạng Media CDN như Youtube Channel hay một hệ thống của Doanh nghiệp sản xuất nội dung số.
+1. - Gia Sư, Quản lý đào tạo, 
+1. - Chuyên viên sản xuất nội dung phân tích Thị trường, chuẩn bị báo cáo thống kê/phân tích nghiên cứu sản phẩm Mỹ phẩm/thời trang/ Rượu vang...
+1. - Tình nguyện viên trong nhiều lĩnh vực cần BA.
+1. - Kinh Doanh và báo cáo phân tích lập kế hoạch kinh doanh.
+
+Nhiều vấn đề ngoại lệ, tưởng không liên quan nhưng lại liên quan mật thiết tới không tưởng, 
+ví dụ: đánh giày, bồi bàn, bán quán cà phê muối, phục vụ bếp trên tàu... tất cả đều tốt nhưng vẻ bề ngoài không liên quan lắm đến những thứ chúng ta vừa nêu trên. Chúng vẫn giúp chúng ta tăng kỹ năng giao tiếp, kỹ năng xử lý tình huống, nhớ lâu theo rất nhiều cách khác nhau, tuân thủ quy trình chất lượng dịch vụ... Nhưng những công việc trên chỉ gói gọn ở những đặc điểm cơ bản vậy, việc có BA phải gắn liền tới các quy luật tính toán, quản lý sửa đổi bản chất công việc để nhằm tìm ra sai sót để thay đổi chất lượng công việc, tài chính, cơ chế/chính sách... BA có thì mới giúp mở rộng quy mô kinh doanh sản xuất, mới có đường hướng để phát triển lên được. Làm những việc ngoại lệ này sẽ không lâu được, nên cân nhắt thay đổi với một khoảng thời gian nhất định. Học BA để thay đổi hình thức làm việc, vị trí công việc, quy mô và cách thức thực hiện công việc. Dần dần biến những công việc ngoại lệ trên trở thành kỹ năng mềm. 
+- > Tất cả chỉ là lý thuyết, phải thử nghiệm / trải nghiệm rồi mới biết. dần mới thấu hiểu. Đừng ngại chuyện không có kinh nghiệm, giờ không chỉ có ngành BA, DA, CI/CD, Agile, PM mà các ngành nghề khác cũng vậy, trong vòng xoáy thay đổi công nghệ, cạnh tranh thị trường , khan hiếm nhân lực có trình độ, có kinh nghiệm gặp thách thức về AI/ML, IoT phát triển ứng dụng ... 
+- Các Doanh nghiệp cũng không thể đòi hỏi yêu cầu quá nhiều về kinh nghiệm như trước được, mà phải xác định là BA, DA, CI-CD, BPMN, Agile là những thứ hành trang bắt buộc của người mình cần tuyển và cụ thể hơn trước, Tôi viết thế này để vạch ra cái đích giúp các bạn mạnh dạn tự tin học, bổ sung kiến thức/ chứng chỉ làm động viên bản thân tiến đến phỏng vấn tuyển dụng vào ngành này.
