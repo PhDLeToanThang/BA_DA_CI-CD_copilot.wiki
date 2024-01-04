@@ -1,9 +1,10 @@
-
-![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/4f229b4b-ed02-4d01-860b-cc1282f98dde)
-
 **III.1. Sự khác biệt giữa Business Analytics và Data Analytics**
 
 Đúng như tên gọi của chúng, nhiệm vụ của Business Analytics là phân tích dưới góc nhìn kinh doanh. Trong khi đó, Data Analytics phụ trách những vấn đề liên quan đến dữ liệu. Song không ít người nhầm lẫn giữa hai thuật ngữ này. Theo đó, chúng sẽ được phân biệt dựa trên 3 khía cạnh: Key Focus, Scope of Work (phạm vi công việc) và Requirement (yêu cầu).
+
+![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/4f229b4b-ed02-4d01-860b-cc1282f98dde)
+
+_Business Analytics bên trái vs Data Analytics bên phải_
 
 * Đối với Business Analytics, bạn cần biết cách phản ứng với dữ liệu. Điều đó có nghĩa rằng, bạn phải hiểu được ý nghĩa, mức độ quan trọng của dữ liệu mình đang có, nhằm giúp doanh nghiệp nhìn nhận tình hình thực tại và có định hướng đúng đắn cho tương lai.
 * Trong khi đó, Data Analytics lại chủ yếu tập trung vào việc phân tích và kết luận về các vấn đề liên quan đến dữ liệu. Người làm Data Analytics sẽ đảm nhiệm việc nghiên cứu, dọn dẹp, chuyển đổi và mô hình hóa các dữ liệu thành thông tin hữu ích hỗ trợ cho việc đưa ra quyết định kinh doanh.
@@ -22,6 +23,8 @@
 Một thuật ngữ khác cũng thường xuyên bị nhầm lẫn với Business Analytics là Business Intelligence. Hãy cùng phân biệt chúng dựa trên 3 khía cạnh sau: Business focus, Analytics Focus và Requirement.
 
 ![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/045a3d22-1c5b-47f5-ba1e-9abea17484d3)
+
+_Business Analytics bên trái vs Business Intelligence bên phải_
 
 **Business focus**
 * Người làm Business Analytics sẽ luôn phải trả lời những câu hỏi “Why”: Tại sao chúng ta lại gặp tình trạng này, chúng ta phải làm gì/sẽ làm gì để đưa ra được những phân tích, dự hướng đến việc tư vấn cho stakeholder (các bên liên quan)?
