@@ -22,7 +22,7 @@ Các hoạt động tương tác giữa BA với các đối tượng trong côn
 
 Lịch trình làm việc của BA:
 
-![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/0ead2596-1349-435e-924b-b2a6a8a1bdba)
+![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/f03181a3-c984-4dbf-9d9f-3c0e5e29ebd7)
 
 Quy trình cơ bản và các đầu việc tổng quát của BA:
 
