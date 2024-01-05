@@ -33,24 +33,29 @@ _Ảnh: AI_Creatos, tự đề: các quy trình và nội dung công việc cơ 
 _ví dụ cơ bản về việc các Doanh nghiệp cần tuyển dụng_:https://123job.vn/vi%E1%BB%87c-l%C3%A0m-Business-analyst
 
 
-**3. Phân biệt Data Analyst và Business Analyst**
+**3. Phân biệt Data Analyst và Business Analyst**: 
 Như vậy ở trên, chúng ta đã hiểu sơ qua về data analyst và business analyst là gì
 Nhiều người vẫn thường nhầm lẫn hai công việc này là giống nhau nhưng thực chất nó khác nhau hoàn toàn. Dưới đây là cách phân biệt Data Analyst và Business Analyst:
 
 **1. Điểm giống giữa Business Analyst và Data Analyst là gì?**
+
 - Điểm giống nhau lớn nhất của 2 vị trí này là về mục đích làm việc. Mục đích của Business Analyst và Data Analyst đều là giúp tối ưu hóa hiệu quả sản xuất, hiệu quả kinh doanh hay cơ cấu tổ chức cho công ty, doanh nghiệp.
 - Bên cạnh đó, cả hai vị trí này đều bắt buộc cần có khả năng và kỹ năng làm việc nhóm tốt, tuy nhiên đòi hỏi này ở Business Analyst vẫn cao hơn một chút.
 
 **2. Điểm khác biệt giữa Business Analyst và Data Analyst là gì?**
+
 **- Về kỹ năng:** 
+
 _- Business Analyst:_ đòi hỏi các kiến thức khoa học dữ liệu, kỹ năng giao tiếp nội bộ, kỹ năng phân tích, kỹ năng đàm phán truyền cảm hứng và kỹ năng quản lý đầy đủ công cụ và thông tin kiểm chứng. 
 _- Data Analyst:_ đòi hỏi các kỹ năng gần như tương tự nhưng tập trung nhiều hơn vào các thao tác kỹ thuật dữ liệu. 
 
 **Tương tác với người dùng (khách hàng, đối tác, đồng đội)**: 
+
 _- Data Analyst:_ làm việc trực tiếp với dữ liệu, lấy dữ liệu làm trung tâm và coi dữ liệu là nguồn tham khảo chính. 
 _- Business Analyst:_ coi cả hai loại dữ liệu bao gồm dữ liệu thu thập và dữ liệu phân tích là nền móng để phác thảo một kế hoạch liên quan tới tình hình kinh doanh của một doanh nghiệp với trọng tâm cuối cùng là làm hài lòng  khách hàng.
 
 **Vai trò và trách nhiệm chính**: 
+
 _- Business Analyst:_ cung cấp các đặc tả chức năng thiết lập nền tảng của thiết kế hệ thống công nghệ. 
 _- Data Analyst:_ trích xuất ý nghĩa từ dữ liệu được tạo ra hoặc thu thập bởi hệ thống. Data Analyst có thể tự động hóa một số nhiệm vụ của BA, cung cấp các kiến thức kinh doanh có ý nghĩa.
 
@@ -60,28 +65,40 @@ _Ảnh: AI_Creatos, tự đề: So sánh sự khác nhau giữa Business Analyst
 
 
 **3. Các vị trí việc làm của nghề Business Analyst**
-**1. Business Process Analyst:**
+
+**1. Business Process Analyst**:
+
 - Business Process Analyst chịu trách nhiệm chính trong việc phân tích quy trình nghiệp vụ nhưng có một chút thiên về kĩ thuật hơn. Kết quả công việc của vị trí này ở dạng hướng về kĩ thuật hơn với một loạt những mô hình mô phỏng quy trình nghiệp vụ.
-**2. IT Business Analyst:**
+
+**2. IT Business Analyst**:
+
 - IT Business Analyst hay còn được gọi là chuyên viên phân tích kinh doanh công nghệ thông tin, là người chịu trách nhiệm chính trong việc quản lý và tạo điều kiện cho các dự án kinh doanh tập trung vào công nghệ, sở hữu kiến thức về kinh doanh và phần mềm.
-**3. Systems Analyst (SA):**
+
+**3. Systems Analyst (SA)**:
+
 - Cũng là một IT Business Analyst như bên trên, nhưng System Analyst sẽ tập trung nhiều hơn vào việc phân tích và thiết kế hệ thống/sản phẩm kỹ thuật. Nhìn chung, họ không được mong đợi thể hiện trách nhiệm trong việc khơi gợi và quản lý yêu cầu người dùng. Tuy nhiên Systems Analyst lại có thể liên quan đến việc tạo tài liệu thiết kế sản phẩm/hệ thống.
-**4. Data Analyst:**
+
+**4. Data Analyst**:
+
 - Đây là vị trí mà công việc sẽ tập trung vào phân tích dữ liệu và thông tin từ nhiều nguồn khác nhau trong một hệ thống thông tin hoặc tổ chức kinh tế. Kết quả phân tích sẽ là cơ sở giúp hỗ trợ trong việc xác định, dự đoán vấn đề cũng như đưa ra quyết định thay đổi để giải quyết.
-**5. Usability/UX Analyst/Design UI/UX/Thiết kế Giao diện/Trải nghiệm người dùng:**
+
+**5. Usability/UX Analyst/Design UI/UX/Thiết kế Giao diện/Trải nghiệm người dùng**:
+
 - Đây là công việc có liên quan đến việc phân tích thói quen và hành vi của người tiêu dùng để từ đó có những thiết kế giao diện cho một sản phẩm sao cho thân thiện và tiện lợi cho người dùng. Ở vị trí này, BA sẽ tập trung chủ yếu vào tính khả dụng và việc trải nghiệm sản phẩm của người tiêu dùng.
 ![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/bc4dae9c-4c55-49ff-ad0a-a9c6720f5bf7)
 
 Ảnh: AI_Creators, tự đề: Usability/UX Analyst là ai?
 
-**6. Functional Architect (FA)**
+**6. Functional Architect (FA)**:
+
 - Đây là vị trí BA nhưng lại tập trung chủ yếu ở việc quản lý tính năng của một sản phẩm. Rất giống với vị trí Product Manager tuy nhiên Functional Architect lại tập trung thiên về việc sản phẩm sẽ hoạt động như thế nào, với chức năng gì hơn là xét về khía cạnh thị trường của sản phẩm hay thời gian để đưa một sản phẩm vào thị trường mà thường thấy ở một Product Manager.
 
 ![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/c02dab99-60d4-4dc2-b489-43de73fa4978)
 
-Ảnh: AI_Creators, tự đề: Functional Architect nghề này là ai ?
+Ảnh: AI_Creators, tự đề: Functional Architect nghề này là ai?
 
-**7. Business Systems Analyst**
+**7. Business Systems Analyst**:
+
 - Đây là vai trò quan trọng và nổi trội nhất của một người làm BA. Theo trình tự timeline của dự án, một người có vai trò Business System Analyst sẽ có những nhiệm vụ chính sau:
 1. Tìm kiếm và khai thác thông tin từ các Stakeholders về chức năng và yêu cầu của dự án, có thể thông qua email, phỏng vấn trực tiếp hoặc demo hệ thống.
 1. Làm tài liệu. 
