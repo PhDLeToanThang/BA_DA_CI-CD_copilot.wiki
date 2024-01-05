@@ -6,7 +6,7 @@ _(ảnh từ AI: Image_Creators, tiêu đề vẽ nội dung ngẫu nhiên: Mớ
 
 ![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/e7cbeddd-4186-4f41-bd8e-7d2469bc9b03)
 
-Đó là chuyện yêu cầu kinh nghiệm khi đi phỏng vấn làm [Business Analyst](https://thinhnotes.com/chuyen-nghe-ba/business-analyst-la-gi-va-lam-nhung-gi/).
+Đó là chuyện yêu cầu kinh nghiệm khi đi phỏng vấn làm Business Analyst.
 2 đối tượng được đề cập tới:
 1. Những bạn còn đang ngồi giảng đường, mong muốn làm BA, nhưng đang lo lắng, bồn chồn. Không biết chưa có kinh nghiệm thì có ứng tuyển BA ổn không.
 1. Những bạn đã đi làm, nhưng không phải làm BA. Giờ muốn chuyển sang làm BA, nhưng lại sợ kinh nghiệm không phù hợp.
@@ -80,7 +80,7 @@ ví dụ trên đây là về một Job Description. Mặc dù nghe giống tuy�
 1. **Vẽ phác thảo, tóm tắt công việc** , mô phỏng cách hiểu, cách sắp xếp trật tự, trình tự quy trình BPMN / BPA, Mindset...
 
 **Kỹ năng cứng**
-1. **Viết tài liệu dự án** ==> Kiến thức và thực hành về UML, [BPMN](https://thinhnotes.com/chuyen-nghe-ba/bpmn-va-su-loi-hai-cua-no/) và các loại document có trong dự án.
+1. **Viết tài liệu dự án** ==> Kiến thức và thực hành về UML, BPMN và các loại document có trong dự án.
 1. **Hiểu nghiệp vụ** ==> Hiểu các nghiệp vụ về Sales, Kế toán, Sản xuất, Marketing, Customer Service, Field Service, Supply Chain…
 1. **Kho tri thức "KnowledgeBase"** ==> Hiểu về đặc thù các ngành nghề như Banking, Finance, Insurance, Manufacture, Horeca (hotel-restaurant-cafe), Retail, Human Resource, Real Estate, Education…
 1. **Thiết kế database** ==> Kiến thức và thực hành về database, hiểu về SQL…
@@ -94,7 +94,7 @@ Tuy nhiên theo mình thì bạn vẫn nên tự phân tích các đầu mục c
 Để tự bản thân mình xác định xem có thực sự hiểu những gì người ta đang cần hay không.
 
 Kết thúc phân tích Job Description một cách cụ thể.
-(Các bạn nên đọc thêm về các bài kỹ năng cần có của BA [tại đây](https://thinhnotes.com/chuyen-nghe-ba/ky-nang-can-co-cua-nguoi-lam-ba-tap-1/) nhé)
+(Các bạn nên đọc thêm về các bài kỹ năng cần có của BA tại đây nhé)
 Tiếp theo, mình sẽ nói về những hành động cụ thể mà bạn có thể làm ngay, để đáp ứng được với các yêu cầu công việc này.
 
 I.2.**Trường hợp còn ngồi hoặc đã từng ngồi trên ghế nhà trường:**
