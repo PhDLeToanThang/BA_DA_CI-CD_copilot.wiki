@@ -85,6 +85,7 @@ _Ảnh: AI_Creatos, tự đề: So sánh sự khác nhau giữa Business Analyst
 **5. Usability/UX Analyst/Design UI/UX/Thiết kế Giao diện/Trải nghiệm người dùng**:
 
 - Đây là công việc có liên quan đến việc phân tích thói quen và hành vi của người tiêu dùng để từ đó có những thiết kế giao diện cho một sản phẩm sao cho thân thiện và tiện lợi cho người dùng. Ở vị trí này, BA sẽ tập trung chủ yếu vào tính khả dụng và việc trải nghiệm sản phẩm của người tiêu dùng.
+
 ![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/bc4dae9c-4c55-49ff-ad0a-a9c6720f5bf7)
 
 Ảnh: AI_Creators, tự đề: Usability/UX Analyst là ai?
