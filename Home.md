@@ -1,4 +1,4 @@
-**Business Analyst and Data Analyst for beginner**
+|**Business Analyst and Data Analyst for beginner**
 
 _Business Analyst là gì?_
 
