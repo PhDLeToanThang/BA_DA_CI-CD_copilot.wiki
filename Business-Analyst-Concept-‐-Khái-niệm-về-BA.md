@@ -46,7 +46,7 @@ Mình sẽ phải chọn xem đâu là Solution phù hợp nhất ngay lúc này
 
     - Vợ con đang ở nhà chờ cơm.
     - Đồng bọn đang chờ ở bàn nhậu.
-    - Một cuộc hẹn cà phê nào đó vào buổi tối
+    - Một cuộc hẹn cà phê nào đó vào buổi tối.
     - Hoặc mình chính là Stakeholder.
 
 Khi đã có solution, mình phải thực hiện quá trình Transition một cách hiệu quả, tiết kiệm thời gian. Mình có thể khẩn trương dắt xe tới ngay một trạm xăng gần đó hoặc gọi đồng bọn tới giúp. Tất cả những lựa chọn này đều tùy ở bản thân mình, miễn đáp ứng được mục tiêu xe được đổ xăng để chạy về nhà là thành công.
@@ -71,4 +71,4 @@ Tiện thể, Stakeholder trong tiếng Việt nghĩa là "các bên liên quan"
 
 ![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/1a0135fe-d77e-406d-a1bf-cc123f4aece6)
 
-_Tác giả: AI_Creators với chủ đề: Những người này chính là Stakeholders cùng ngồi thảo luận_
+_Tác giả: AI_Creators với chủ đề: Các Stakeholders đang cùng nhau thảo luận_
