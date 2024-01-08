@@ -1,3 +1,4 @@
+**I. Khái niệm về BA**
 1. Các vấn đề mà doanh nghiệp đang gặp phải gọi chung là Business Problem - BP và doanh nghiệp có mục tiêu phải giải quyết được các vấn đề này gọi là Business Target - BT. Các mục tiêu đó có các tương tác, tác nghiệp với nhiều đối tượng "người - người - thiết bị" gọi là Business Objectives.
 
 2. Từ các Business Objective, BA sẽ làm việc với Stakeholders "Đối tượng chịu trách nhiệm" để đưa ra các giải pháp "Solutions" cụ thể. Các Solutions này phải đáp ứng được yêu cầu của các Stakeholder.
@@ -8,13 +9,15 @@
 
 Do đó, Business Analyst là một loại công việc và người nào làm 4 đầu việc nêu trên chính là Business Analyst.
 
+**1.1. Một số lầm tưởng về BA**
+
 Mình thấy có nhiều bạn vẫn có một số lầm tưởng như sau: 
 - BA phải nói được ngôn ngữ kinh doanh cũng như ngôn ngữ lập trình CNTT và họ cũng hiểu được cả các khái niệm kinh doanh, lẫn các khái niệm đặc thù trong ngành CNTT như: CSDL, Web service, API, Cloud, ảo hoá, sàn thương mại điện tử, chuyển đổi số, số hoá, v.v
 - Nhắc đến BA là nhắc đến “cầu nối” hay “người phiên dịch”. Như mình đã giải thích, đó chỉ là điều kiện cần về kỹ năng mềm của BA chứ không nói lên được nghề này là gì và làm những gì.
 - Và giải pháp "solutions" không chỉ là một hệ thống, phần mềm, phần cứng hay một giải pháp công nghệ nào mà đó có thể là bất kỳ điều gì khác. Từ việc thay đổi chính sách, quy trình trong doanh nghiệp, nội quy, tác phong/thao tác, hay đơn thuần chỉ là tập huấn, chuyển giao công nghệ, thi chứng chỉ đạt chuẩn, đào tạo lại cho doanh nghiệp mình theo tổ, nhóm, v.v miễn sao giải quyết được Business Objectives thì đó đều là Solutions.
 
 
-**II.2. Một vài ví dụ điển hình**
+**II. Một vài ví dụ điển hình**
 
 Có một công ty muốn mở rộng thị trường. Họ cần quản lý khách hàng và các cơ hội kinh doanh một cách tốt hơn. Trong thời điểm hiện tại, thay vì tất cả đều được quản lý bằng Excel, một [hệ thống CRM](https://thinhnotes.com/chuyen-nghe-ba/crm-hoat-dong-nhu-the-nao-p1/) có thể sẽ giúp họ quản lý hiệu quả hơn những thứ trên. Business Objective ở đây là muốn quản lý tốt hơn khách hàng và các cơ hội kinh doanh. BA cần phải nhìn ra điều này và cung cấp solution bằng việc áp dụng hệ thống CRM vào bộ máy hoạt động của công ty đó.
 
@@ -30,7 +33,7 @@ Một điểm nữa, không phải lúc nào việc áp dụng một hệ thốn
 
 
 
-**II.3.Business Analyst xuất hiện ở mọi ngóc ngách trong cuộc sống**
+**III.Business Analyst xuất hiện ở mọi ngóc ngách trong cuộc sống**
 
 Quả thực, BA tồn tại ở mọi ngóc ngách trong cuộc sống của mình. Ví dụ mình đang đi làm về, bỗng dưng xe hết xăng. Ngay lúc đó mình muốn: tìm  trạm xăng >> đổ xăng >> chạy tiếp về nhà. Vậy Business Objectives lúc này của mình sẽ là: “xe được đổ xăng để chạy tiếp về nhà” đúng không nào.
 
@@ -53,7 +56,9 @@ Khi đã có solution, mình phải thực hiện quá trình Transition một c
 
 Nếu thực hiện các việc trên thì các bạn đã làm việc như một Business Analyst rồi. Chỉ khác ở chỗ không phải trong môi trường công việc, mà là trong cuộc sống thực tế thôi.
 
-**II.4. Business Analyst không chỉ tồn tại trong mỗi lĩnh vực IT** 
+
+
+**IV. Business Analyst không chỉ tồn tại trong mỗi lĩnh vực IT** 
 
 Thực tế, BA có ở trong mọi lĩnh vực, ngành nghề. Từ “business” không chỉ có nghĩa là kinh doanh hay nghiệp vụ mà còn là “vấn đề”. Các bạn xem phim Mỹ hay có câu: “This is not your business!”. Business đồng nghĩa với matter. Do vậy, Business Analyst hiểu rộng ra là người đi phân tích và giải quyết các vấn đề.
 
