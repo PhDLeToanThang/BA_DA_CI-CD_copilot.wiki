@@ -19,13 +19,13 @@ Mình thấy có nhiều bạn vẫn có một số lầm tưởng như sau:
 
 **II. Một vài ví dụ điển hình**
 
-Có một công ty muốn mở rộng thị trường. Họ cần quản lý khách hàng và các cơ hội kinh doanh một cách tốt hơn. Trong thời điểm hiện tại, thay vì tất cả đều được quản lý bằng Excel, một [hệ thống CRM](https://thinhnotes.com/chuyen-nghe-ba/crm-hoat-dong-nhu-the-nao-p1/) có thể sẽ giúp họ quản lý hiệu quả hơn những thứ trên. Business Objective ở đây là muốn quản lý tốt hơn khách hàng và các cơ hội kinh doanh. BA cần phải nhìn ra điều này và cung cấp solution bằng việc áp dụng hệ thống CRM vào bộ máy hoạt động của công ty đó.
+Có một công ty muốn mở rộng thị trường. Họ cần quản lý khách hàng và các cơ hội kinh doanh một cách tốt hơn. Trong thời điểm hiện tại, thay vì tất cả đều được quản lý bằng Excel, một hệ thống CRM có thể sẽ giúp họ quản lý hiệu quả hơn những thứ trên. Business Objective ở đây là muốn quản lý tốt hơn khách hàng và các cơ hội kinh doanh. BA cần phải nhìn ra điều này và cung cấp solution bằng việc áp dụng hệ thống CRM vào bộ máy hoạt động của công ty đó.
 
 Tuy nhiên đời không như mơ :3
 
-Không phải lúc nào Business Objectives cũng rõ ràng và đơn giản như vậy. Đa phần khách hàng cũng không biết bản thân họ muốn gì hoặc muốn quá nhiều từ đó khiến công việc Business Analyst cần phải có [nhiều đồ nghề](https://thinhnotes.com/chuyen-nghe-ba/nghe-cua-business-analyst/) hơn nữa, để nhìn ra được đâu mới là Business Objectives thật sự của khách hàng.
+Không phải lúc nào Business Objectives cũng rõ ràng và đơn giản như vậy. Đa phần khách hàng cũng không biết bản thân họ muốn gì hoặc muốn quá nhiều từ đó khiến công việc Business Analyst cần phải có nhiều công cụ phần mềm và kỹ năng hơn nữa, để nhìn ra được đâu mới là Business Objectives thật sự của khách hàng.
 
-Họ nói cần [A không có nghĩa là họ đang thiếu A](https://thinhnotes.com/chuyen-nghe-ba/requirement-trong-business-analyst-duoc-xu-ly-the-nao/) hoặc họ nói cần A nhưng thực chất lại cần B. Oái ăm chính là ở đây. Vậy muốn phát hiện chính xác vấn đề của họ đã khó, đề xuất solutions phù hợp lại càng khó hơn. Nên “phiên dịch” không phải là một từ có thể lột tả được chính xác công việc của một BA thực thụ.
+Họ nói cần [A không có nghĩa là họ đang thiếu A hoặc họ nói cần A nhưng thực chất lại cần B. Oái ăm chính là ở đây. Vậy muốn phát hiện chính xác vấn đề của họ đã khó, đề xuất solutions phù hợp lại càng khó hơn. Nên “phiên dịch” không phải là một từ có thể lột tả được chính xác công việc của một BA thực thụ.
 
 Một điểm nữa, không phải lúc nào việc áp dụng một hệ thống mới cũng là phương án hay và sử dụng Excel cũng là cách hoạt động lỗi thời. Có một số tổ chức vận hành bộ máy hoạt động của họ chỉ với những sheet Excel. Vì họ đã “trưởng thành” và họ biết mình cần gì, bao nhiêu là đủ với họ.
 
