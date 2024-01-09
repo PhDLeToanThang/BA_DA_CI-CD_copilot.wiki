@@ -1,12 +1,12 @@
 **I. Sự khác biệt giữa Business Analytics và Data Analytics** 
 
-Đúng như tên gọi của chúng, nhiệm vụ của Business Analytics là phân tích dưới góc nhìn kinh doanh. Trong khi đó, Data Analytics phụ trách những vấn đề liên quan đến dữ liệu. Song, không ít người nhầm lẫn giữa hai thuật ngữ này. Để tiếp nối chương trước, chúng ta hãy cùng tìm hiểu sâu hơn về sự khác biệt này dựa trên 3 khía cạnh: Key Focus, Scope of Work (phạm vi công việc) và Requirement (yêu cầu).
+Đúng như tên gọi của chúng, nhiệm vụ của Business Analytics là phân tích dưới góc nhìn kinh doanh. Trong khi đó, Data Analytics phụ trách những vấn đề liên quan đến dữ liệu. Song, không ít người nhầm lẫn giữa hai thuật ngữ này. Để tiếp nối chương trước, chúng ta hãy cùng tìm hiểu sâu hơn về sự khác biệt này dựa trên 3 khía cạnh: Key Focus (mục tiêu chính), Scope of Work (phạm vi công việc) và Requirement (yêu cầu).
 
 ![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/4f229b4b-ed02-4d01-860b-cc1282f98dde)
 
 _Business Analytics bên trái vs Data Analytics bên phải_
 
-**1.1. Key focus**
+**1.1. Key focus - Mục tiêu chính**
 
 - Đối với Business Analytics, bạn cần biết cách phản ứng với dữ liệu. Điều đó có nghĩa bạn phải hiểu được ý nghĩa, mức độ quan trọng của dữ liệu mình đang có nhằm giúp doanh nghiệp nhìn nhận tình hình thực tại và có định hướng đúng đắn cho tương lai.
 - Trong khi đó, Data Analytics lại chủ yếu tập trung vào việc phân tích và kết luận về các vấn đề liên quan đến dữ liệu. Người làm Data Analytics sẽ đảm nhiệm việc nghiên cứu, dọn dẹp, chuyển đổi và mô hình hóa các dữ liệu thành thông tin hữu ích hỗ trợ cho việc đưa ra quyết định kinh doanh.
@@ -36,7 +36,7 @@ _Business Analytics bên trái vs Business Intelligence bên phải_
 - Business Analytics ưu tiên những Predictive Analysis (phân tích dự báo). Nói cách khác, Business Analytics sẽ sử dụng data-mining (khai phá dữ liệu), model (mô hình), machine learning (học máy), v.v để xem xét ý nghĩa và tận dụng tối đa dữ liệu. Qua đó, Business Analytics sẽ đưa ra những dự báo tình hình tương lai cho doanh nghiệp.
 - Trong khi đó, người làm Business Intelligence sẽ sử dụng công cụ Descriptive Analysis (phân tích mô tả), thống kê, tóm tắt dữ liệu quá khứ, dữ liệu hiện tại. Họ sẽ đào sâu vào những điều đã-xảy-ra hơn là những điều đang-xảy-ra.
 
-**2.3. Yêu cầu**
+**2.3. Requirement - Yêu cầu**
 - Nếu muốn trở thành một chuyên gia về Business Analytics, bạn không thể chỉ dừng lại ở việc viết báo cáo (thống kê, bảng biểu…). Bạn cần phải tìm hiểu thêm về các xu hướng, thu thập những thông tin trong quá khứ và hiện tại. Từ đó, bạn sẽ dự đoán được tương lai và yêu cầu các bộ phận, phòng ban liên quan hành động dựa trên dự báo.
 - Đối với người làm Business Intelligence, họ cần cố gắng viết, sắp xếp và điều chỉnh những bản báo cáo theo cách dễ đọc và thân thiện nhất (dashboard, chart, PowerPoint, v.v). Muốn theo nghề này, bạn cần có kiến thức về toán học, số liệu thống kê cũng như biết sử dụng công cụ thiết kế, trình bày bảng biểu, biểu đồ một cách sinh động, hấp dẫn nhưng vẫn rõ nghĩa.
 
