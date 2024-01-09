@@ -1,15 +1,14 @@
-[Mới ra trường không kinh nghiệm, sao làm BA?]
 
 ![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/b8589724-07b2-4e4b-b4f4-432e7075f5e6)
 
-_(ảnh từ AI: Image_Creators, tiêu đề vẽ nội dung ngẫu nhiên: Mới ra trường không kinh nghiệm, sao làm được Bussiness Analytics)_
+_(ảnh từ AI: Image_Creators, tựa đề: Mới ra trường không kinh nghiệm, sao làm được Bussiness Analytics)_
 
 ![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/e7cbeddd-4186-4f41-bd8e-7d2469bc9b03)
 
-Đó là chuyện yêu cầu kinh nghiệm khi đi phỏng vấn làm Business Analyst.
-2 đối tượng được đề cập tới:
-1. Những bạn còn đang ngồi giảng đường, mong muốn làm BA, nhưng đang lo lắng, bồn chồn. Không biết chưa có kinh nghiệm thì có ứng tuyển BA ổn không.
-1. Những bạn đã đi làm, nhưng không phải làm BA. Giờ muốn chuyển sang làm BA, nhưng lại sợ kinh nghiệm không phù hợp.
+Mình viết bài này nhằm chia sẻ kiến thức cũng như kinh nghiệm cho các bạn muốn "dấn thân" vào nghề BA, cụ thể là về những yêu cầu kinh nghiệm khi các bạn đi phỏng vấn. Hai đối tượng độc giả mà mình muốn hướng tới:
+
+1. Những bạn còn đang ngồi trên ghế giảng đường, mong muốn làm BA nhưng đang lo lắng, bồn chồn. Không biết chưa có kinh nghiệm thì ứng tuyển BA được không.
+2. Những bạn đã đi làm, nhưng không làm BA. Giờ muốn chuyển sang làm BA nhưng lại sợ kinh nghiệm không phù hợp.
 
 
 ***
