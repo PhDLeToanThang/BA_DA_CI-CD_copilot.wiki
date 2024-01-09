@@ -25,7 +25,7 @@ Tuy nhiên đời không như mơ :3
 
 Không phải lúc nào Business Objectives cũng rõ ràng và đơn giản như vậy. Đa phần khách hàng cũng không biết bản thân họ muốn gì hoặc muốn quá nhiều từ đó khiến công việc Business Analyst cần phải có nhiều công cụ phần mềm và kỹ năng hơn nữa, để nhìn ra được đâu mới là Business Objectives thật sự của khách hàng.
 
-Họ nói cần [A không có nghĩa là họ đang thiếu A hoặc họ nói cần A nhưng thực chất lại cần B. Oái ăm chính là ở đây. Vậy muốn phát hiện chính xác vấn đề của họ đã khó, đề xuất solutions phù hợp lại càng khó hơn. Nên “phiên dịch” không phải là một từ có thể lột tả được chính xác công việc của một BA thực thụ.
+Họ nói cần A không có nghĩa là họ đang thiếu A hoặc họ nói cần A nhưng thực chất lại cần B. Oái ăm chính là ở đây. Vậy muốn phát hiện chính xác vấn đề của họ đã khó, đề xuất solutions phù hợp lại càng khó hơn. Nên “phiên dịch” không phải là một từ có thể lột tả được chính xác công việc của một BA thực thụ.
 
 Một điểm nữa, không phải lúc nào việc áp dụng một hệ thống mới cũng là phương án hay và sử dụng Excel cũng là cách hoạt động lỗi thời. Có một số tổ chức vận hành bộ máy hoạt động của họ chỉ với những sheet Excel. Vì họ đã “trưởng thành” và họ biết mình cần gì, bao nhiêu là đủ với họ.
 
@@ -33,7 +33,7 @@ Một điểm nữa, không phải lúc nào việc áp dụng một hệ thốn
 
 
 
-**III.Business Analyst xuất hiện ở mọi ngóc ngách trong cuộc sống**
+**III. Business Analyst xuất hiện ở mọi ngóc ngách trong cuộc sống**
 
 Quả thực, BA tồn tại ở mọi ngóc ngách trong cuộc sống của mình. Ví dụ mình đang đi làm về, bỗng dưng xe hết xăng. Ngay lúc đó mình muốn: tìm  trạm xăng >> đổ xăng >> chạy tiếp về nhà. Vậy Business Objectives lúc này của mình sẽ là: “xe được đổ xăng để chạy tiếp về nhà” đúng không nào.
 
