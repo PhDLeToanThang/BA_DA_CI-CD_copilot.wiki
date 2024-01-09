@@ -1,4 +1,4 @@
-Nhìn từ góc độ ông/bà chủ doanh nghiệp, nhà tuyển dụng hay người quản lý, có một số định nghĩa về hai nghề sau: Business Analyst và Data Analyst là gì, đâu là sự khác biệt giữa hai nghề này.
+Trong phần này, hãy cùng tìm hiểu một số định nghĩa về hai nghề Business Analyst và Data Analyst và sự khác biệt giữa chúng từ góc độ của chủ doanh nghiệp, nhà tuyển dụng và người quản lý.
 
 **I. Định nghĩa DA và BA**
 
@@ -35,7 +35,7 @@ _ví dụ cơ bản về việc các Doanh nghiệp cần tuyển dụng_:https:
 
 **II. Phân biệt Data Analyst và Business Analyst** 
 
-Như vậy ở trên, chúng ta đã hiểu sơ qua về Data analyst và Business analyst là gì. Nhiều người vẫn thường nhầm lẫn hai công việc này là một nhưng thực chất nó khác nhau hoàn toàn. Dưới đây là cách phân biệt Data Analyst và Business Analyst:
+Như vậy ở trên, chúng ta đã hiểu sơ qua về DA và BA là gì. Nhiều người vẫn thường nhầm lẫn hai công việc này là một nhưng thực chất nó khác nhau hoàn toàn. Dưới đây là sự khác biệt của chúng:
 
 **2.1. Điểm giống nhau của Business Analyst và Data Analyst là gì?**
 
