@@ -1,4 +1,4 @@
-||![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/fcf4afa0-16c5-435c-9291-1adc3e72696d)
+![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/fcf4afa0-16c5-435c-9291-1adc3e72696d)
 
 Business Analyst là gì?
 Nhiều bạn vẫn hay nói Business Analyst là cầu nối, giúp kết nối và truyền đạt yêu cầu của khách hàng với đội ngũ lập trình. Thực ra hiểu vậy cũng mới đúng một phần, không bao quát hết ý nghĩa của nghề BA, bởi vì nếu bạn lại biết về MIS, về Data Analyst và rồi vô tình hay hữu ý học thêm về Project Manager và cũng có kỹ năng làm non-code hoặc chút ít coding thì đâu ai gọi bạn là BA đâu vì bạn có thể đã trở thành CTO hoặc CDO rồi.
