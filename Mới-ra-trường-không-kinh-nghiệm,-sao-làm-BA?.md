@@ -136,11 +136,12 @@ Các hãng có sản phẩm về Quản trị tài chính "ERP", Quản lý và 
 Nhiều ngành nghề có sự góp mặt của BA như:
 - Viết bài, tạp chí, tin hoạt động doanh nghiệp cần phân tích số liệu từ BA.
 - MC dẫn chương trình TV / một Channel có trên mạng Media CDN như Youtube hay một hệ thống của doanh nghiệp sản xuất nội dung số.
-- Gia sư, quản lý đào tạo. 
+- Gia sư. 
+- Quản lý đào tạo. 
 - Chuyên viên sản xuất nội dung và phân tích thị trường: chuẩn bị báo cáo thống kê/phân tích nghiên cứu sản phẩm mỹ phẩm/thời trang/ rượu vang...
 - Tình nguyện viên trong nhiều lĩnh vực cần BA.
 - Kinh doanh và báo cáo phân tích lập kế hoạch kinh doanh.
 
 Nhiều công việc ngoại lệ, tưởng không liên quan nhưng lại liên quan mật thiết tới không tưởng. Ví dụ: đánh giày, bồi bàn, bán quán cà phê muối, phục vụ bếp trên tàu, v.v tất cả đều tốt nhưng bề ngoài không liên quan lắm đến những điều chúng ta vừa nêu trên. Những việc này vẫn giúp chúng ta phát triển kỹ năng giao tiếp, kỹ năng xử lý tình huống, khả năng nhớ lâu theo rất nhiều cách khác nhau, khả năng tuân thủ quy trình chất lượng dịch vụ, v.v. Nhưng những công việc trên chỉ gói gọn ở những đặc điểm cơ bản vậy còn việc có BA phải gắn liền tới các quy luật tính toán, quản lý sửa đổi bản chất công việc để nhằm tìm ra sai sót để thay đổi chất lượng công việc, tài chính, cơ chế/chính sách... Có BA thì mới giúp mở rộng quy mô kinh doanh sản xuất, mới có đường hướng để phát triển. Làm những việc ngoại lệ này sẽ không lâu được, nên cân nhắt thay đổi với một khoảng thời gian nhất định. Học BA để thay đổi hình thức làm việc, (vị trí công việc), quy mô và cách thức thực hiện công việc. Dần dần biến những công việc ngoại lệ trên trở thành kỹ năng mềm. 
-- > Tất cả chỉ là lý thuyết, phải thử nghiệm / trải nghiệm rồi mới biết, mới hiểu. Đừng ngại chuyện không có kinh nghiệm, giờ không chỉ có ngành BA, DA, CI/CD, Agile, PM mà các ngành nghề khác cũng vậy. Trong vòng xoáy thay đổi công nghệ, cạnh tranh thị trường, vẫn khan hiếm nhân lực có trình độ, có kinh nghiệm gặp thách thức về AI/ML, IoT phát triển ứng dụng ... 
+> Tất cả chỉ là lý thuyết, phải thử nghiệm / trải nghiệm rồi mới biết, mới hiểu. Đừng ngại chuyện không có kinh nghiệm, giờ không chỉ có ngành BA, DA, CI/CD, Agile, PM mà các ngành nghề khác cũng vậy. Trong vòng xoáy thay đổi công nghệ, cạnh tranh thị trường, vẫn khan hiếm nhân lực có trình độ, có kinh nghiệm gặp thách thức về AI/ML, IoT phát triển ứng dụng ... 
 Các doanh nghiệp cũng không thể đòi hỏi, yêu cầu quá nhiều về kinh nghiệm như trước được mà phải xác định BA, DA, CI-CD, BPMN, Agile là những hành trang bắt buộc của người mình cần tuyển. Với những bạn sinh viên cũng như những bạn đã đi làm và muốn chuyển sang làm BA, tôi viết bài này nhằm vạch ra cái đích giúp các bạn mạnh dạn tự tin học, bổ sung kiến thức, chứng chỉ nhằm động viên bản thân tiến đến vòng phỏng vấn tuyển dụng vào ngành này.
