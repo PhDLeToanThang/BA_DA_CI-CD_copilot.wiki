@@ -118,7 +118,7 @@ _Chốt lại cái hình ảnh: AI_Creators: Nghề BA là gì?_
 
 Đa số sinh viên chỉ mới tự tìm hiểu để có thêm kỹ năng cứng, cố gắng ứng dụng chúng nhiều nhất có thể khi đi thực tập. Đối với người đi làm, do doanh nghiệp có trung tâm đào tạo và có các chương trình tập huấn đầy đủ thì sẽ có nhiều cơ hội để nâng dần kiến thức và kỹ năng cứng, nhưng tôi viết như vậy không có ý so sánh "con gà có trước hay quả trứng có trước" vì mọi thứ đều phải có điểm xuất phát. Ở thời tôi chỉ có Barcode thì sẽ không biết QR code là gì nhưng đều có nguyên lý chung là phải số hoá và chuyển các dữ liệu tương tác được với các thiết bị phần cứng, Như vậy thời của tôi không có nhiều tài nguyên nghiên cứu, còn giờ chúng ta có quá nhiều tư liệu từ miễn phí tới trả phí, có trên mạng hoặc ở thư viện, giúp các bạn tự nghiên cứu, tự tìm tòi. Nói như vậy để các bạn có quyết tâm, có chịu bỏ thời gian công sức vào học BA hay không.
 
-**5.1. Nguồn hoc**
+**5.1. Nguồn học**
 
 Hiện nay có rất nhiều nguồn tự học như: [Udemy](https://www.udemy.com/), [Pluralsight](https://www.pluralsight.com/), [Business Analyst vs Data Analyst | Business Analytics vs Data Analytics | Simplilearn](https://www.youtube.com/watch?v=FHiVbCjXczo), [HƯỚNG DẪN SỬ DỤNG GITHUB SIÊU DỄ HIỂU](https://www.youtube.com/watch?v=rtg6_QtEsYw),  CI-CD, Non-code, Low Code, BPMN.... còn quyết tâm và máu lửa hơn thì các bạn cứ để dành một ít vốn liếng đi học tại Trung tâm có các Khoá đào tạo BA + DA + CI-CD là khá tuyệt vời cho mục tiêu cần đạt được.
 
