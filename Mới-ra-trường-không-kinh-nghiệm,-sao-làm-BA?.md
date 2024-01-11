@@ -79,31 +79,26 @@ Thông thường, dưới phần Mô tả công việc sẽ luôn có phần Yê
 
 Kết thúc phân tích Job Description một cách cụ thể. Các bạn nhớ đón đọc các bài về kỹ năng cần có của BA tại đây nhé.
 
-Tiếp theo, mình sẽ nói về những hành động cụ thể mà bạn có thể thực hiện ngay, để đáp ứng được với các yêu cầu công việc này.
+**III. Làm sao để đáp ứng yêu cầu công việc của BA khi vẫn còn đang ngồi trên ghế nhà trường?**
 
-I.2.**Trường hợp còn ngồi hoặc đã từng ngồi trên ghế nhà trường:**
-Khi còn ngồi ghế giảng đường thì có khá nhiều con đường để bạn lựa chọn, cụ thể gồm 6 hoặc động cơ bản sau:
-1. Tham gia các Câu lạc bộ trong trường.
-1. Tham gia các hoạt động tình nguyện/ thiện nguyện.
-1. Đi làm thêm, đi làm pạt-tham, đi thực tập nửa ngày.
-1. Xung phong thuyết trình theo chuyên đề.
-1. Học theo nhóm, làm đồ án, làm bài tập theo nhóm
-1. Cuối cùng là đi thực tập viết báo cáo thực tập.
+Tiếp theo, mình sẽ nói về những hành động cụ thể mà bạn có thể thực hiện ngay, để đáp ứng được với các yêu cầu công việc này khi còn là sinh viên, gồm 6 hoặc động cơ bản sau:
+1. Tham gia các câu lạc bộ trong trường.
+2. Tham gia các hoạt động tình nguyện.
+3. Đi làm part-time.
+4. Học theo nhóm, làm đồ án, làm bài tập chuyên đề theo nhóm.
+5. Cuối cùng, đi thực tập.
 
-**Khuyến nghị:** Các bạn ở thời sinh viên nên tham gia làm những thứ trên. ít nhất cũng phải 2/6 các hoạt động trên. Thì khi đó, ra trường mới có thể tìm được việc phù hợp, vì BA là công việc cần tương tác giữa người với người và người với máy/ công nghệ...
+**Khuyến nghị:** Các bạn ở thời sinh viên nên thực hiện những việ kể trên trên, tối thiểu 2/6 hoạt động. Khi đó, ra trường mới có thể tìm được việc phù hợp, vì BA là công việc cần tương tác giữa người với người và người với máy/ công nghệ...
 
 
-I.3.**Chiêm nghiệm:**
-- 1 nhân vật học năm 1 Đại học chơi game, ngủ, ôn và thi qua kỳ. sang năm 2 chán học chuyển sang tham gia vào các câu lạc bộ sinh viên có cả ép buộc lẫn tình nguyện trong Trường lúc đó.
-- Các câu lạc bộ chủ yếu như: Yêu thích kính lúp quang học vì thời đó kinh hiển vi là đồ quý hiếm và phóng không rõ tới phân bào, giảm phân hay nguyên phân NST và cũng không thể ghi hình video.
-- Câu lạc bộ thứ 2 là vẽ "Truyền thần" các hình có trong kinh lúp/hiển vi soi được.
-- Tự tổ chức các sự kiện diễn đàn, thảo luận hoặc hình như là tranh luận về các tiêu bản, bản thảo, các phản ứng hoá học và cả trình tự thuyết trình về sinh giới, các hoạt động thực tập tại các Vùng nghiên cứu Sinh vật học như Tam Đảo, Đầm Ô-loan, Rừng sinh quyền Cúc phương...
-- Trên lớp thì chịu khó làm việc nhóm, bàn luận về bài toán từ đại cương đến cao cấp và giải thuật trên máy tính mSDOS, PASCAL, BORLAND C ... 
-- Thuyết trình chính được dựng trên Windows Group 3.11 và có thêm MS Foxpro for DOS rồi thêm Lotus note Presenter không rõ nó kiếm đâu ra từ hội kiến trúc sư bắc âu. Không ai đẩy nó lên thì nó cũng xung phòng rứt điểm để bạn bè trong team đỡ lăn tăn.
-- Nó cũng tham gia nhiều cuộc thi trong chuyên ngành, kiếm tiền, kiếm giải thưởng như: Phân bố ngành giáp xác, ngành chân khớp, ngành chân đố,lớp côn trùng, bộ cánh vẩy ,thi bảo quản ướp mẫu thực động vật... Thi bảo quản bảo dưỡng ống kính và sử dụng kính hiện vi quang học ... chuyển thể hình ảnh Vi điện tử sang Video MP2... Cho tới xây dựng dữ liệu có cấu trúc quản lý hồ sơ địa chính đất đai 4 quận ở Hà nội bằng Foxpro for DOS...
-- Nó cũng tham gia mấy tổ chức phi lợi nhuận như hội người mù YAPS của Ấn Độ, Băng-la, Hiệp hội người mù thế giới và Quỹ công nghệ Dailsy for You và do Quỹ Nippon tài trợ.
-- Trong lúc học Đại học còn tổ chức dạy tin học văn phòng , soạn thảo văn bản bằng BKED, gõ văn bản nhanh bằng 101 bàn phìm Masterkeyboard, cách dùng HĐH MS-DOS/ PC DOS 7 của IBM...
-- Kỹ năng trao đổi, trình bày, thuyết trình được luyện tập hàng ngày, câu truyện đã xây ra hơn 33 năm.
+**IV. Chiêm nghiệm:**
+Một nhân vật học năm nhất Đại học chơi game, ngủ, ôn tập và thi qua kỳ. Sang năm 2 ngưòi này chán học, chuyển sang tham gia vào các câu lạc bộ sinh viên (có cả ép buộc lẫn tình nguyện) trong trường lúc đó. Các câu lạc bộ chủ yếu là về: Yêu thích kính lúp quang học vì thời đó kinh hiển vi là đồ quý hiếm và phóng không rõ tới phân bào, giảm phân hay nguyên phân NST (nhiễm sắc thể) và cũng không thể quay lại video. Câu lạc bộ thứ 2 là vẽ "Truyền thần" các hình có trong kinh lúp/hiển vi soi được. Ngưòi này cùng các bạn trong CLB tự tổ chức các sự kiện diễn đàn, thảo luận, tranh luận về các tiêu bản, bản thảo, các phản ứng hoá học và thuyết trình về sinh giới, các hoạt động thực tập tại các Vùng nghiên cứu Sinh vật học như Tam Đảo, Đầm Ô Loan, Rừng sinh quyền Cúc Phương,v.v. Trên lớp thì chịu khó làm việc nhóm, bàn luận về bài toán từ đại cương đến cao cấp và giải thuật trên máy tính mSDOS, PASCAL, BORLAND C,v.v. 
+
+Bài thuyết trình chính được dựng trên Windows Group 3.11 và có thêm MS Foxpro for DOS rồi thêm Lotus note Presenter (không rõ nó kiếm đâu ra từ Hội Kiến trúc sư Bắc Âu). Không ai đẩy nó lên thì nó cũng xung phong dứt điểm để bạn bè trong team đỡ lăn tăn. Nó cũng kiếm được tiền và rinh về nhiều giải thưởng từ việc tham gia nhiều cuộc thi chuyên ngành như: Phân bố ngành giáp xác, ngành chân khớp, ngành chân đố, lớp côn trùng, bộ cánh vẩy; Thi bảo quản ướp mẫu thực động vật; Thi bảo quản bảo dưỡng ống kính và sử dụng kính hiện vi quang học; Chuyển thể hình ảnh Vi điện tử sang Video MP2 cho tới xây dựng dữ liệu có cấu trúc quản lý hồ sơ địa chính đất đai 4 quận ở Hà nội bằng Foxpro for DOS, v.v. Nó cũng tham gia mấy tổ chức phi lợi nhuận như Hội Người mù YAPS của Ấn Độ, Băng-la; Hiệp hội Người mù thế giới và Quỹ Công nghệ Daisy For You và do Quỹ Nippon tài trợ.
+- Trong lúc học Đại học còn tổ chức dạy Tin học văn phòng, Soạn thảo văn bản bằng BKED, Gõ văn bản nhanh bằng 101 bàn phìm Masterkeyboard, cách dùng HĐH MS-DOS/ PC DOS 7 của IBM...
+- Kỹ năng trao đổi, trình bày, thuyết trình được luyện tập hàng ngày, 
+
+câu chuyện đã xây ra hơn 33 năm.
 
 I.4.**Phân tích:**
 - Sơ bộ thì nhân vất đó có đủ kỹ năng mềm cho nghề BA, còn phần còn lại là kỹ năng cứng nó tiếp cận bằng kiểu gì.
