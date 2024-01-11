@@ -5,7 +5,7 @@ _(ảnh từ AI: Image_Creators, tựa đề: Mới ra trường không kinh ngh
 
 ![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/e7cbeddd-4186-4f41-bd8e-7d2469bc9b03)
 
-Bạn đang là sinh viên, chưa có nhiều kinh nghiệm nên không dám ứng tuyển dù muốn làm về BA? Hay bạn đã đi làm, giờ muốn chuyển sang làm BA nhưng lại sợ kinh nghiệm làm việc hiện tại không phù hợp? Nếu câu trả lời là "Có" thì bài viết này chắc chắn dành cho bạn và sẽ giúp bạn hiểu được phần nào về nghề này cũng như tăng sự tự tin của bạn trong quá trình tìm việc.
+Bạn đang là sinh viên mới ra trường? Bạn thấy mình chưa có nhiều kinh nghiệm nên không dám ứng tuyển dù muốn làm về BA? Nếu câu trả lời là "Có" thì bài viết này chắc chắn dành cho bạn và sẽ giúp bạn hiểu được phần nào về nghề này cũng như tăng sự tự tin của bản thân trong quá trình tìm việc.
 
 
 ***
@@ -86,7 +86,7 @@ Tiếp theo, mình sẽ nói về những hành động cụ thể mà bạn có
 4. Học theo nhóm, làm đồ án, làm bài tập chuyên đề theo nhóm.
 5. Cuối cùng, đi thực tập.
 
-**Khuyến nghị:** Các bạn ở thời sinh viên nên thực hiện những việc kể trên trên, tối thiểu 2/5 hoạt động. Khi đó, ra trường mới có thể tìm được việc phù hợp, vì BA là công việc cần tương tác giữa người với người và người với máy/ công nghệ...
+**Lời khuyên cá nhân:** Các bạn ở thời sinh viên nên thực hiện những việc kể trên trên, tối thiểu 2/5 hoạt động. Khi đó, ra trường mới có thể tìm được việc phù hợp, vì BA là công việc cần tương tác giữa người với người và người với máy/ công nghệ...
 
 
 **IV. Chiêm nghiệm:**
