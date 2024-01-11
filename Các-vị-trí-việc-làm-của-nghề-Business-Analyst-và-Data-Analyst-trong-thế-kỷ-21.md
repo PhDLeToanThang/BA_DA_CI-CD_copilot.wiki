@@ -101,7 +101,7 @@ Cũng là vị trí BA nhưng lại tập trung chủ yếu ở việc quản l�
 **3.7. Business Systems Analyst**:
 
 Là vai trò quan trọng và nổi trội nhất của một người làm BA. Theo trình tự timeline của dự án, một người có vai trò Business System Analyst sẽ có những nhiệm vụ chính sau:
-   - Tìm kiếm và khai thác thông tin từ các Stakeholders về chức năng và yêu cầu của dự án, cóthể thông qua email, phỏng vấn trực tiếp hoặc demo hệ thống.
+   - Tìm kiếm và khai thác thông tin từ các Stakeholders về chức năng và yêu cầu của dự án, có thể thông qua email, phỏng vấn trực tiếp hoặc demo hệ thống.
    - Làm tài liệu. 
    - Truyền đạt thông tin.
 
