@@ -5,96 +5,81 @@ _(ảnh từ AI: Image_Creators, tựa đề: Mới ra trường không kinh ngh
 
 ![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/e7cbeddd-4186-4f41-bd8e-7d2469bc9b03)
 
-Mình viết bài này nhằm chia sẻ kiến thức cũng như kinh nghiệm cho các bạn muốn "dấn thân" vào nghề BA, cụ thể là về những yêu cầu kinh nghiệm khi các bạn đi phỏng vấn. Hai đối tượng độc giả mà mình muốn hướng tới:
-
-1. Những bạn còn đang ngồi trên ghế giảng đường, mong muốn làm BA nhưng đang lo lắng, bồn chồn. Không biết chưa có kinh nghiệm thì ứng tuyển BA được không.
-2. Những bạn đã đi làm, nhưng không làm BA. Giờ muốn chuyển sang làm BA nhưng lại sợ kinh nghiệm không phù hợp.
+Bạn đang là sinh viên, chưa có nhiều kinh nghiệm nên không dám ứng tuyển dù muốn làm về BA? Hay bạn đã đi làm, giờ muốn chuyển sang làm BA nhưng lại sợ kinh nghiệm làm việc hiện tại không phù hợp? Nếu câu trả lời là "Có" thì bài viết này chắc chắn dành cho bạn và sẽ giúp bạn hiểu được phần nào về nghề này cũng như tăng sự tự tin của bạn trong quá trình tìm việc.
 
 
 ***
 
-I.1. Miêu tả công việc hay hiểu là Kinh nghiệm làm việc?
+**I. Miêu tả công việc hay hiểu là Kinh nghiệm làm việc?**
 
 ![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/8e6c6307-b38b-4b64-9515-09ce79222a58)
 
-Tất cả đều bắt đầu từ Job Description viết tắt JD.
-
-- Nhà tuyển dụng viết JD không chỉ để bạn đọc vào rồi xem thử xem: cái này mình đã từng làm chưa, cái kia mình chưa làm bao giờ hết, hay cái này khó quá nên chắc không phù hợp... sai sai sai sai.
-- Nhà tuyển dụng viết JD là để bạn xem xét một cách cẩn thận. Rồi từ từ suy xét xem: Kinh nghiệm của mình có làm được những việc này hay không? Chứ không phải: Mình đã từng làm những việc này hay chưa?
-- Như vậy để làm BA (hoặc bất kỳ công việc nào khác), đầu tiên các bạn phải hiểu công việc đó làm gì? 
-- Sau khi biết được công việc đó làm gì, các bạn phải ngồi chiêm nghiệm lại các kinh nghiệm mình có. 
-- Sau đó, phân tích và liên hệ lại kinh nghiệm của mình vào công việc trong Job Description. 
-- Cuối cùng là rút ra kết luận, mình có thực sự phù hợp hay không.
+Tất cả đều bắt đầu từ Job Description - JD. Nhà tuyển dụng viết JD không chỉ để bạn vào đọc rồi xem thử xem: "Cái này mình đã từng làm chưa?", "Cái kia mình chưa làm bao giờ" hay "Cái này khó quá nên chắc không phù hợp"... sai sai sai sai. JD được soạn ra là để bạn suy xét kỹ lưỡng "Kinh nghiệm của mình có làm được những việc này hay không?" chứ không phải "Mình đã từng làm những việc này hay chưa?". Như vậy để làm BA (hoặc bất kỳ công việc nào khác), đầu tiên các bạn phải tìm hiểu công việc đó làm gì. Kế đó, các bạn nên ngồi chiêm nghiệm lại những kinh nghiệm mình đang có. Sau đó, phân tích và liên hệ lại kinh nghiệm của mình vào công việc trong Job Description. Cuối cùng rút ra kết luận mình có thực sự phù hợp hay không.
 
 > Nghiên cứu Job Description >> Chiêm nghiệm >> Phân tích >> Kết luận >> Chốt
 
-_Ví dụ khập khiễng: Sẽ không ai tuyển một thợ Nail đi làm BA, và cũng không ai tuyển một BA đi làm thợ Nail cả. Tuyển thợ điện đi làm thợ sửa ống nước, thợ sửa xe máy thì được. Chứ tuyển thợ điện đi làm kỹ sư cầu đường bộ/ đường thuỷ/ đường sắt thì quả thật rất khó thành công._
+_Ví dụ khập khiễng: Sẽ không ai tuyển một thợ làm móng đi làm BA và cũng không ai tuyển một BA đi làm thợ làm móng cả. Tuyển thợ điện đi làm thợ sửa ống nước, thợ sửa xe máy thì được. Chứ tuyển thợ điện đi làm kỹ sư cầu đường bộ/ đường thuỷ/ đường sắt thì quả thật rất khó thành công._
 
-- Giữa kinh nghiệm và yêu cầu công việc thực tế, nó phải có gì đó ăn nhậu với nhau khớp với nhau về logic, trình độ và kinh nghiệm với thực tế. Không có bước làm rõ vấn đề thì mọi việc khó và đổ vỡ là chắc chắn. 
-Do đó, biết mình biết ta, trăm trận không thua. Khi đó các bạn mới dám mạnh dạn tự tin mà đi phỏng vấn có cơ hội tìm việc thành công.
+Giữa kinh nghiệm và yêu cầu công việc thực tế, nó phải có gì đó ăn khớp với nhau về logic, trình độ học vấn và kinh nghiệm với thực tế. Không có bước làm rõ vấn đề thì mọi việc sẽ trở nên khó khăn và thậm chí thất bại. Do đó, biết mình biết ta, trăm trận không thua. Khi đó các bạn mới dám mạnh dạn, tự tin đi phỏng vấn, từ đó nâng cao cơ hội tìm việc thành công.
 
 ![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/f2b14ac5-e349-422d-ac64-8f0cb141c250)
 
-I.2. Yêu cầu công việc của Phân tích kinh doanh:
-- Hiểu được điều cơ bản trên, bạn sẽ tự vạch ra cho mình những bước đi đúng đắn nhất từ thời trung cấp, cao đẳng, sinh viên hoặc người đi làm. 
-Cái mình cần ở đây là kinh-nghiệm-liên-quan-tới-yêu-cầu-công-việc-thực-tiễn của BA.
+**II. Yêu cầu công việc của Phân tích kinh doanh:**
 
-**Vậy đâu là yêu cầu công việc của BA?**
+Hiểu được điều cơ bản trên, bạn sẽ tự vạch ra cho mình những bước đi đúng đắn nhất từ khi còn ngồi trên ghế nhà trường hay ngay cả khi bạn đã đi làm nhưng muốn chuyển ngành. Cái mình cần ở đây là kinh-nghiệm-liên-quan-tới-yêu-cầu-công-việc-thực-tiễn của BA.
+
+Vậy đâu là yêu cầu công việc của BA? 
 
 TUYỂN DỤNG BUSINESS ANALYST
 
-Mô tả công việc
+1. Mô tả công việc:
 
-1. Thu thập yêu cầu từ khách hàng.
-1. Làm Gap Analysis
-1. Viết tài liệu dự án, đặc tả yêu cầu.
-1. Thiết kế UX/UI, database.
-1. Làm việc trực tiếp với SCRUM team.
-1. Thực hiện các buổi UAT, Training khách hàng.
-1. Trao đổi dàn bài, đề cương với Giảng viên,
-1. Đưa nội dung bài giảng lên LMS/LCMS.
-1. ...
+- Thu thập yêu cầu từ khách hàng.
+- Làm Gap Analysis.
+- Viết tài liệu dự án, đặc tả yêu cầu.
+- Thiết kế UX/UI, database.
+- Làm việc trực tiếp với SCRUM team.
+- Thực hiện các buổi UAT, training khách hàng.
+- Trao đổi dàn bài, đề cương với giảng viên,
+- Đưa nội dung bài giảng lên LMS/LCMS.
+  ...
 
-Yêu cầu:
+2. Yêu cầu:
 
-1. Có tình yêu nghề… tới mức đam mêm và say đắm.
-1. Có bằng cấp các ngành kinh doanh/ công nghệ.
-1. Thành thạo tiếng Anh, nói được tiếng Nhật, tiếng Ý, tiếng Hàn và đọc được tài liệu tiếng Trung, Tiếng Nga.
-1. Có kho tư liệu điện tử kiến thức về ngành sản xuất, y tế, giáo dục, nhân sự, tài chính, ngân hàng, Công nghệ … nói chung là biết tuốt.
-1. Hiểu tường tận về Cynber security, Cloud, BigData, Virtualization là một lợi thế.
-1. Thuần thục Agile/ Scrum / CI-CD / Github / Gitlab.
-1. Có khả năng multitask, như vừa lấy yêu cầu, vừa document ngay tại chỗ làm việc.
-1. Yêu cầu năng suất làm việc cao, có thể làm việc liên tù tì từ 9 giờ sáng tới 9 giờ tối mà không lèm bèm, càm ràm gì hết :(.
-1. …
+- Có tình yêu nghề… tới mức đam mêm và say đắm.
+- Có bằng cấp về các ngành Kinh doanh/ Công nghệ.
+- Thành thạo tiếng Anh, nói được tiếng Nhật, tiếng Ý, tiếng Hàn và đọc được tài liệu tiếng Trung, Tiếng Nga.
+- Có kho tư liệu điện tử kiến thức về ngành sản xuất, y tế, giáo dục, nhân sự, tài chính, ngân hàng, công nghệ … nói chung là biết tuốt.
+- Hiểu tường tận về Cyber security, Cloud, BigData, Virtualization là một lợi thế.
+- Thuần thục Agile/ Scrum / CI-CD / Github / Gitlab.
+- Có khả năng multitask, như vừa lấy yêu cầu, vừa document ngay tại chỗ làm việc.
+- Yêu cầu năng suất làm việc cao, có thể làm việc liên tù tì từ 9 giờ sáng tới 9 giờ tối mà không lèm bèm, càm ràm gì hết :(.
+  …
 
-ví dụ trên đây là về một Job Description. Mặc dù nghe giống tuyển siêu nhân ở Hollywood hơn là tuyển BA. Nhưng không sao, các bạn chỉ cần để ý tới phần mô tả công việc thôi.
-
-Đó là những công việc mà một người BA sẽ làm. Do đó, mình cần phải chuẩn bị xậy dựng "build up" những kinh nghiệm liên quan tới các đầu việc này. Phân tích một chút về các công việc đặc trưng của BA thì gồm 2 nhóm kỹ năng:
+Trên đây là một ví dụ về Job Description. Mặc dù nghe giống tuyển siêu nhân ở Hollywood hơn là tuyển BA nhưng không sao, các bạn chỉ cần để ý tới phần Mô tả công việc thôi. Đó là những công việc mà một BA sẽ làm. Do đó, mình cần phải chuẩn bị "build up" những kinh nghiệm liên quan tới các đầu việc này. Hãy cùng phân tích một chút về các công việc đặc trưng của BA, gồm 2 nhóm kỹ năng:
 
 **Kỹ năng mềm:**
-1. **Thu thập yêu cầu** từ khách hàng ==> Kỹ năng giao tiếp, thuyết phục, thuyết trình, đặt câu hỏi, lắng nghe, thấu hiểu…
-1. **Viết tài liệu dự án** ==> Kỹ năng và kiến thức về Word, Excel, Power Point, kỹ năng đánh máy, tối ưu công việc, làm sao cho nhanh, cho hiệu quả.
-1. **Làm việc với các stakeholders** (khách hàng, Dev, PM, QA, QC…) ==> Kỹ năng làm việc nhóm, xử lý xung đột, kiểm soát cảm xúc, tư duy logic…
-1. **Lên kế hoạch công việc** ==> Kỹ năng planning, time management.
-1. **Vẽ phác thảo, tóm tắt công việc** , mô phỏng cách hiểu, cách sắp xếp trật tự, trình tự quy trình BPMN / BPA, Mindset...
+- **Thu thập yêu cầu** từ khách hàng ==> Kỹ năng giao tiếp, thuyết phục, thuyết trình, đặt câu hỏi, lắng nghe, thấu hiểu…
+- **Viết tài liệu dự án** ==> Kỹ năng và kiến thức về Word, Excel, Power Point, kỹ năng đánh máy, tối ưu công việc, làm sao cho nhanh, cho hiệu quả.
+- **Làm việc với các stakeholders** (khách hàng, Dev, PM, QA, QC…) ==> Kỹ năng làm việc nhóm, xử lý xung đột, kiểm soát cảm xúc, tư duy logic…
+- **Lên kế hoạch công việc** ==> Kỹ năng planning, time management.
+- **Vẽ phác thảo, tóm tắt công việc** , mô phỏng cách hiểu, cách sắp xếp trật tự, trình tự quy trình BPMN / BPA, Mindset...
 
-**Kỹ năng cứng**
-1. **Viết tài liệu dự án** ==> Kiến thức và thực hành về UML, BPMN và các loại document có trong dự án.
-1. **Hiểu nghiệp vụ** ==> Hiểu các nghiệp vụ về Sales, Kế toán, Sản xuất, Marketing, Customer Service, Field Service, Supply Chain…
-1. **Kho tri thức "KnowledgeBase"** ==> Hiểu về đặc thù các ngành nghề như Banking, Finance, Insurance, Manufacture, Horeca (hotel-restaurant-cafe), Retail, Human Resource, Real Estate, Education…
-1. **Thiết kế database** ==> Kiến thức và thực hành về database, hiểu về SQL…
-1. **Có kiến thức về công nghệ** ==> Hiểu cách một application, web app hay mobile app hoạt động. Đối với làm triển khai thì hiểu công nghệ của các hãng (như Microsoft, SAP, Oracle…). Hoặc hiểu về các khái niệm như API, Web Service…
-1. **Thiết kế mockup, prototype** ==> Kiến thức căn bản về UX/UI và thực hành trên các tool như Visio, Balsamiq Mockup, Axure…
-1. **Hiểu quy trình làm việc** ==> Kiến thức về Agile/ Scrum, Waterpark, Waterfall hoặc các development management tool như TFS, GitHub, SVN, Jira…
-1. **Học cách tiếp cận và giải quyết vấn đề** TopDown, BottomUp, Approach...
+**Kỹ năng cứng:**
+- **Viết tài liệu dự án** ==> Kiến thức và thực hành về UML, BPMN và các loại tài liệu có trong dự án.
+- **Hiểu nghiệp vụ** ==> Hiểu các nghiệp vụ về Sales, Kế toán, Sản xuất, Marketing, Customer Service, Field Service, Supply Chain, v.v
+- **Kho tri thức "KnowledgeBase"** ==> Hiểu về đặc thù các ngành nghề như Ngân hàng, Tài chính, Bảo hiểm, Sản xuất, Horeca (hotel-restaurant-cafe), Bán lẻ, Nhân sự, Bất động sản, Giáo dục, v.v
+- **Thiết kế database** ==> Kiến thức và thực hành về database, hiểu về SQL…
+- **Có kiến thức về công nghệ** ==> Hiểu cách một application, web app hay mobile app hoạt động. Đối với làm triển khai thì hiểu công nghệ của các hãng (ví dụ: Microsoft, SAP, Oracle, v.v) hoặc hiểu về các khái niệm như API, Web Service…
+- **Thiết kế mockup, prototype** ==> Kiến thức căn bản về UX/UI và thực hành trên các tool như Visio, Balsamiq Mockup, Axure…
+- **Hiểu quy trình làm việc** ==> Kiến thức về Agile/ Scrum, Waterpark, Waterfall hoặc các development management tool như TFS, GitHub, SVN, Jira…
+- **Học cách tiếp cận và giải quyết vấn đề** TopDown, BottomUp, Approach...
 
-Thường thì dưới phần Mô tả công việc, sẽ luôn có phần Yêu cầu kỹ năng/ kinh nghiệm cụ thể. 
-Tuy nhiên theo mình thì bạn vẫn nên tự phân tích các đầu mục công việc này. 
-Để tự bản thân mình xác định xem có thực sự hiểu những gì người ta đang cần hay không.
+Thông thường, dưới phần Mô tả công việc sẽ luôn có phần Yêu cầu kỹ năng/ kinh nghiệm cụ thể. Tuy nhiên theo mình, bạn vẫn nên tự phân tích các đầu mục công việc này để tự mình xác định xem có thực sự hiểu những gì người ta đang cần hay không.
 
-Kết thúc phân tích Job Description một cách cụ thể.
-(Các bạn nên đọc thêm về các bài kỹ năng cần có của BA tại đây nhé)
-Tiếp theo, mình sẽ nói về những hành động cụ thể mà bạn có thể làm ngay, để đáp ứng được với các yêu cầu công việc này.
+Kết thúc phân tích Job Description một cách cụ thể. Các bạn nhớ đón đọc các bài về kỹ năng cần có của BA tại đây nhé.
+
+Tiếp theo, mình sẽ nói về những hành động cụ thể mà bạn có thể thực hiện ngay, để đáp ứng được với các yêu cầu công việc này.
 
 I.2.**Trường hợp còn ngồi hoặc đã từng ngồi trên ghế nhà trường:**
 Khi còn ngồi ghế giảng đường thì có khá nhiều con đường để bạn lựa chọn, cụ thể gồm 6 hoặc động cơ bản sau:
