@@ -92,14 +92,11 @@ Tiếp theo, mình sẽ nói về những hành động cụ thể mà bạn có
 **IV. Chiêm nghiệm:**
 
 Một nhân vật học năm nhất Đại học chơi game, ngủ, ôn tập và thi qua kỳ. Sang năm 2 ngưòi này chán học, chuyển sang tham gia các câu lạc bộ sinh viên (có cả ép buộc lẫn tình nguyện) trong trường lúc đó. Nó thích sinh học nên năng hoạt động trong những CLB liên quan tới ngành này.
-Đó chủ yếu là về kính lúp quang học vì thời đó, kinh hiển vi là đồ quý hiếm và phóng không rõ tới phân bào, giảm phân hay nguyên phân NST (nhiễm sắc thể) và cũng không thể quay lại video. Nó thích vẽ "Truyền thần" các hình có trong kinh lúp/hiển vi soi được nên cũng gia nhập CLB này. Nó và các bạn trong CLB tự tổ chức các sự kiện diễn đàn để thảo luận về các tiêu bản, bản thảo, các phản ứng hoá học; thuyết trình về sinh giới; đi thực địa tại các Vùng nghiên cứu Sinh vật học như Tam Đảo, Đầm Ô Loan, Rừng sinh quyền Cúc Phương,v.v. Trên lớp thì chịu khó làm việc nhóm, bàn luận về bài toán từ đại cương đến cao cấp và giải thuật trên máy tính mSDOS, PASCAL, BORLAND C,... 
+Đó chủ yếu là về kính lúp quang học vì thời đó, kinh hiển vi là đồ quý hiếm và phóng không rõ tới phân bào, giảm phân hay nguyên phân NST (nhiễm sắc thể) và cũng không thể quay lại video. Nó thích vẽ "Truyền thần" các hình có trong kinh lúp/hiển vi soi được nên cũng gia nhập CLB này. Nó và các bạn trong CLB tự tổ chức các sự kiện diễn đàn để thảo luận về các tiêu bản, bản thảo, các phản ứng hoá học; thuyết trình về sinh giới; đi thực địa tại các Vùng nghiên cứu Sinh vật học như Tam Đảo, đầm Ô Loan, rừng sinh quyển Cúc Phương,v.v. Trên lớp thì chịu khó làm việc nhóm, bàn luận về bài toán từ đại cương đến cao cấp và giải thuật trên máy tính mSDOS, PASCAL, BORLAND C,... Thậm chí, trong quá trình đi học, nó còn tổ chức dạy Tin học văn phòng, Soạn thảo văn bản bằng BKED, Gõ văn bản nhanh bằng 101 bàn phím Masterkeyboard, Cách dùng HĐH MS-DOS/ PC DOS 7 của IBM, v.v. 
 
-(Nối đoạn) Bài thuyết trình chính được dựng trên Windows Group 3.11 và có thêm MS Foxpro for DOS rồi thêm Lotus note Presenter (không rõ nó kiếm đâu ra từ Hội Kiến trúc sư Bắc Âu). Không ai đẩy nó lên thì nó cũng dứt khoát xung phong để bạn bè trong team đỡ lăn tăn. Nó cũng kiếm được tiền và rinh về nhiều giải thưởng từ việc tham gia nhiều cuộc thi chuyên ngành như: Phân bố ngành giáp xác, ngành chân khớp, ngành chân đố, lớp côn trùng, bộ cánh vẩy; Thi bảo quản ướp mẫu thực động vật; Thi bảo quản bảo dưỡng ống kính và sử dụng kính hiện vi quang học; Chuyển thể hình ảnh Vi điện tử sang Video MP2 cho tới xây dựng dữ liệu có cấu trúc quản lý hồ sơ địa chính đất đai 4 quận ở Hà nội bằng Foxpro for DOS, v.v. Nó cũng tham gia mấy tổ chức phi lợi nhuận như Hội Người mù YAPS của Ấn Độ, Băng-la; Hiệp hội Người mù thế giới và Quỹ Công nghệ Daisy For You do Quỹ Nippon tài trợ.
+Ở trên lớp, nó thuyết trình về dự án được dựng trên Windows Group 3.11 và có thêm MS Foxpro for DOS rồi thêm Lotus note Presenter (không rõ nó kiếm đâu ra từ Hội Kiến trúc sư Bắc Âu). Không ai đẩy nó lên thì nó cũng dứt khoát xung phong để bạn bè trong team đỡ lăn tăn. Nó cũng kiếm được tiền và rinh về nhiều giải thưởng từ việc tham gia nhiều cuộc thi chuyên ngành như: Phân bố ngành giáp xác, ngành chân khớp, ngành chân đố, lớp côn trùng, bộ cánh vẩy; Thi bảo quản ướp mẫu thực động vật; Thi bảo quản bảo dưỡng ống kính và sử dụng kính hiện vi quang học; Chuyển thể hình ảnh Vi điện tử sang Video MP2 cho tới xây dựng dữ liệu có cấu trúc quản lý hồ sơ địa chính đất đai 4 quận ở Hà nội bằng Foxpro for DOS, v.v. Nó cũng tham gia mấy tổ chức phi lợi nhuận như Hội Người mù YAPS của Ấn Độ, Băng-la; Hiệp hội Người mù thế giới và Quỹ Công nghệ Daisy For You do Quỹ Nippon tài trợ.
 
-- Trong lúc học Đại học, nó còn tổ chức dạy Tin học văn phòng, Soạn thảo văn bản bằng BKED, Gõ văn bản nhanh bằng 101 bàn phìm Masterkeyboard, cách dùng HĐH MS-DOS/ PC DOS 7 của IBM...
-- Kỹ năng trao đổi, trình bày, thuyết trình được luyện tập hàng ngày, (có thể đẩ lên đoạn 1 do có lq tới học đh)
-
-câu chuyện đã xây ra hơn 33 năm.
+Đây là câu chuyện thời đi học của tôi cách đây hơn 33 năm về trước.
 
 **V. Phân tích:**
 
@@ -112,6 +109,7 @@ Sơ bộ thì nhân vật đó có đủ kỹ năng mềm cho nghề BA, phần 
 
 
 **VI. Sơ kết:**
+
 Tóm lại, muốn tích lũy kỹ năng mềm để tiếp cận nghề BA chính là trải nghiệm hết các lĩnh vực có liên quan tới CNTT, các phần mềm giải quyết các kỹ năng và nghiệp vụ mềm. Với kỹ năng cứng, các bạn nên sử dụng thành thục bất kể các thiết bị trong văn phòng như máy in, máy barcode, máy sinh trắc học, máy đo SPO2, máy xay và đun cà phê, máy POS, máy cầm tay đặt hàng/ đọc và nhập số liệu thực đơn khách đã chọn, v.v trong một doanh nghiệp cụ thể nếu có cơ hội => Đó chính là cách làm tăng độ tự tin của bản thân đối với nghề BA. Đối với các bạn sinh viên mới ra trường thực ra cũng không cần yêu cầu kỹ năng cứng quá nhiều. Quan trọng nhất vẫn là thái độ tích cực và kỹ năng mềm của mình thôi, hai cái đó sinh viên hoàn toàn có được bằng cach tự trau dồi, rèn luyện không ngừng.
 
 ![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/43b7b3a2-68b2-4290-ab80-6fc0d70110f8)
