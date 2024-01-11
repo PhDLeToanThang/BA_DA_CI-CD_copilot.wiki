@@ -14,13 +14,13 @@ Bạn đang là sinh viên, chưa có nhiều kinh nghiệm nên không dám ứ
 
 ![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/8e6c6307-b38b-4b64-9515-09ce79222a58)
 
-Tất cả đều bắt đầu từ Job Description - JD. Nhà tuyển dụng viết JD không chỉ để bạn vào đọc rồi xem thử xem: "Cái này mình đã từng làm chưa?", "Cái kia mình chưa làm bao giờ" hay "Cái này khó quá nên chắc không phù hợp"... sai sai sai sai. JD được soạn ra là để bạn suy xét kỹ lưỡng "Kinh nghiệm của mình có làm được những việc này hay không?" chứ không phải "Mình đã từng làm những việc này hay chưa?". Như vậy để làm BA (hoặc bất kỳ công việc nào khác), đầu tiên các bạn phải tìm hiểu công việc đó làm gì. Kế đó, các bạn nên ngồi chiêm nghiệm lại những kinh nghiệm mình đang có. Sau đó, phân tích và liên hệ lại kinh nghiệm của mình vào công việc trong Job Description. Cuối cùng rút ra kết luận mình có thực sự phù hợp hay không.
+Tất cả đều bắt đầu từ Job Description - JD. Nhà tuyển dụng viết JD không chỉ để bạn vào đọc rồi xem thử xem: "Cái này mình đã từng làm chưa?", "Cái kia mình chưa làm bao giờ" hay "Cái này khó quá nên chắc không phù hợp"... sai sai sai sai. JD được soạn ra là để bạn suy xét kỹ lưỡng "Kinh nghiệm của mình có làm được những việc này hay không?" chứ không phải "Mình đã từng làm những việc này hay chưa?". Như vậy để làm BA (hoặc bất kỳ công việc nào khác), đầu tiên các bạn phải tìm hiểu công việc đó làm gì. Tiếp theo, các bạn nên ngồi chiêm nghiệm lại những kinh nghiệm mình đang có. Sau đó, phân tích và liên hệ lại kinh nghiệm của mình vào công việc trong Job Description. Cuối cùng rút ra kết luận mình có thực sự phù hợp hay không.
 
 > Nghiên cứu Job Description >> Chiêm nghiệm >> Phân tích >> Kết luận >> Chốt
 
 _Ví dụ khập khiễng: Sẽ không ai tuyển một thợ làm móng đi làm BA và cũng không ai tuyển một BA đi làm thợ làm móng cả. Tuyển thợ điện đi làm thợ sửa ống nước, thợ sửa xe máy thì được. Chứ tuyển thợ điện đi làm kỹ sư cầu đường bộ/ đường thuỷ/ đường sắt thì quả thật rất khó thành công._
 
-Giữa kinh nghiệm và yêu cầu công việc thực tế, nó phải có gì đó ăn khớp với nhau về logic, trình độ học vấn và kinh nghiệm với thực tế. Không có bước làm rõ vấn đề thì mọi việc sẽ trở nên khó khăn và thậm chí thất bại. Do đó, biết mình biết ta, trăm trận không thua. Khi đó các bạn mới dám mạnh dạn, tự tin đi phỏng vấn, từ đó nâng cao cơ hội tìm việc thành công.
+Giữa kinh nghiệm và yêu cầu công việc thực tế, nó phải có gì đó ăn khớp với nhau về logic, trình độ học vấn và kinh nghiệm với thực tế. Không có bước làm rõ vấn đề thì mọi việc sẽ trở nên khó khăn và thậm chí thất bại. Do đó, biết mình biết ta, trăm trận trăm thắng. Khi đó các bạn mới dám mạnh dạn, tự tin đi phỏng vấn, từ đó nâng cao cơ hội tìm việc thành công.
 
 ![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/f2b14ac5-e349-422d-ac64-8f0cb141c250)
 
