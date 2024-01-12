@@ -22,7 +22,7 @@ _Ví dụ khập khiễng: Sẽ không ai tuyển một thợ làm móng đi là
 
 Giữa kinh nghiệm và yêu cầu công việc thực tế, nó phải có gì đó ăn khớp với nhau về logic, trình độ học vấn và kinh nghiệm với thực tế. Không có bước làm rõ vấn đề thì mọi việc sẽ trở nên khó khăn và thậm chí thất bại. Do đó, biết mình biết ta, trăm trận trăm thắng. Khi đó các bạn mới dám mạnh dạn, tự tin đi phỏng vấn, từ đó nâng cao cơ hội tìm việc thành công.
 
-![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/f2b14ac5-e349-422d-ac64-8f0cb141c250)
+![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/1f90d858-56c7-4a81-8731-75025b910de7)
 
 **II. Yêu cầu công việc của Phân tích kinh doanh:**
 
