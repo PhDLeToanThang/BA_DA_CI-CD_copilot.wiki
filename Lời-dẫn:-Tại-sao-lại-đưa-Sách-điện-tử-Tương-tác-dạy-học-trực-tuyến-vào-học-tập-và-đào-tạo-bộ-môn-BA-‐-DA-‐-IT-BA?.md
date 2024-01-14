@@ -17,4 +17,7 @@ Học về tiếp cận môn DA thì có công cụ phần mềm và ngôn ngữ
 Sách điện tử Tương tác có tác dụng khác với sách thông thường là có đường link URL: 
 [Introduction to the JupyterLab and Jupyter Notebooks](https://jupyter.org/try-jupyter/notebooks/?path=notebooks/Intro.ipynb)
 
-Tóm lại, chúng ta sẽ rất khó có thể in ra giấy, xuất ra file điện tử ở những tư liệu tương tác điện tử đó, chúng có thể là chuẩn SCORM, chặn download, phần mềm Web security... thoe các cấp độ chỉa sẽ khác nhua từ miễn phí, đến chặn tải xuống, chặn in ấn, chặn xuất file PDF từng vùng hoặc toàn bộ file... Mục tiêu chính: hiện hữu nội dung số ở đó để giúp học viên học lý thuyết, thực hành thành một mắt xích cùng Giảng viên tương tác, trao đổi, làm bài và hoàn thành các mô-đun học tập kết thúc chính xác thời gian và nâng cao chất lượng đào tạo. Xét về xuất bản sẽ hiệu quả về thời gian, chất lượng giáo trình được quản lý thuận tiện hơn, thay đổi nội dung rút ngắn thời gian và sát với thực tế đổi mới nội dung đào tạo hơn trước.
+Tóm lại, chúng ta sẽ rất khó có thể in ra giấy, xuất ra file điện tử ở những tài liệu tương tác điện tử đó, chúng có thể là chuẩn SCORM, chặn download, phần mềm Web security... theo các cấp độ khác nhau, từ miễn phí, chặn tải xuống, chặn in ấn, chặn xuất file PDF từng vùng hoặc toàn bộ file... 
+Mục tiêu chính: 
+- Hiển thị nội dung số ở đó để giúp học viên học lý thuyết, thực hành thành một mắt xích cùng Giảng viên tương tác, trao đổi, làm bài và hoàn thành các mô-đun học tập kết thúc chính xác thời gian và nâng cao chất lượng đào tạo. 
+- Xét về xuất bản sẽ hiệu quả về thời gian, chất lượng giáo trình được quản lý thuận tiện hơn, thay đổi nội dung rút ngắn thời gian và sát với thực tế đổi mới nội dung đào tạo hơn trước.
