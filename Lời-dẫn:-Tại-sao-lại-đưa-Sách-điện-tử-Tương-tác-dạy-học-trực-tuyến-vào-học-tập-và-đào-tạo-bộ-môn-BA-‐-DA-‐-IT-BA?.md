@@ -12,6 +12,9 @@ Trong nội dung chương đầu này nói về học BA, DA, IT BA và viết C
 
 Môn BA, DA, IT BA là môn rất đặc thù cần sức sáng tạo và cách thức quản lý đào tạo đổi mới, quy trình tương tác thực hiện chặt chẽ, cần nhiều cách thức và kỹ năng quản lý nội dung, của Giảng viên và Trung tâm đào tạo để chúng thành tài sản của Trung tâm đào tạo và của chính Học viên, phát triển, cải tiến (document version), môn này không có Hãng nào cũng như 1 Trường Đại học nào thực hiện độc tôn được, mà chỉ có thể tham khảo nghiên cứu để phát triển ra cách thức riêng, vậy thì Sách đọc điện tử Tương tác chính là công cụ đặc thù, hữu ích cho những cái riêng đó.
 
-ví dụ sau: Học về tiếp cận môn DA thì có công cụ Python, học viên mới học thì rất cần công cụ để thực hành, máy tính không biết có đáp ứng, chưa cài phần mềm vì còn nhiều bước cấu hình thư viện ... 
+ví dụ sau thay lời bạt: 
+Học về tiếp cận môn DA thì có công cụ phần mềm và ngôn ngữ Python, học viên mới học thì rất cần công cụ để thực hành, máy tính không biết có đáp ứng, chưa cài phần mềm vì còn nhiều bước cấu hình thư viện ... 
 Sách điện tử Tương tác có tác dụng khác với sách thông thường là có đường link URL: 
-(https://jupyter.org/try-jupyter/notebooks/?path=notebooks/Intro.ipynb)
+[Introduction to the JupyterLab and Jupyter Notebooks](https://jupyter.org/try-jupyter/notebooks/?path=notebooks/Intro.ipynb)
+
+Tóm lại, chúng ta sẽ rất khó có thể in ra giấy, xuất ra file điện tử ở những tư liệu tương tác điện tử đó, chúng có thể là chuẩn SCORM, chặn download, phần mềm Web security... thoe các cấp độ chỉa sẽ khác nhua từ miễn phí, đến chặn tải xuống, chặn in ấn, chặn xuất file PDF từng vùng hoặc toàn bộ file... Mục tiêu chính: hiện hữu nội dung số ở đó để giúp học viên học lý thuyết, thực hành thành một mắt xích cùng Giảng viên tương tác, trao đổi, làm bài và hoàn thành các mô-đun học tập kết thúc chính xác thời gian và nâng cao chất lượng đào tạo. Xét về xuất bản sẽ hiệu quả về thời gian, chất lượng giáo trình được quản lý thuận tiện hơn, thay đổi nội dung rút ngắn thời gian và sát với thực tế đổi mới nội dung đào tạo hơn trước.
