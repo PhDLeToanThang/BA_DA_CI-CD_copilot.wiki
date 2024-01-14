@@ -14,4 +14,4 @@ Môn BA, DA, IT BA là môn rất đặc thù cần sức sáng tạo và cách 
 
 ví dụ sau: Học về tiếp cận môn DA thì có công cụ Python, học viên mới học thì rất cần công cụ để thực hành, máy tính không biết có đáp ứng, chưa cài phần mềm vì còn nhiều bước cấu hình thư viện ... 
 Sách điện tử Tương tác có tác dụng khác với sách thông thường là có đường link URL: 
-` [https://jupyter.org/try-jupyter/notebooks/?path=notebooks/Intro.ipynb](https://jupyter.org/try-jupyter/notebooks/?path=notebooks/Intro.ipynb) `
+(https://jupyter.org/try-jupyter/notebooks/?path=notebooks/Intro.ipynb)
