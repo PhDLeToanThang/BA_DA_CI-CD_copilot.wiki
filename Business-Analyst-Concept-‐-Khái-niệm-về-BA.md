@@ -60,19 +60,19 @@ Tóm lại, vai trò của Business Analyst rất quan trọng trong việc phâ
 
 **IV. Business Analyst không chỉ tồn tại trong mỗi lĩnh vực IT** 
 
-Thực tế, BA có ở trong mọi lĩnh vực, ngành nghề. Từ “business” không chỉ có nghĩa là kinh doanh hay nghiệp vụ mà còn là “vấn đề”. Các bạn xem phim Mỹ hay có câu: “This is not your business!”. Business đồng nghĩa với matter. Do vậy, Business Analyst hiểu rộng ra là người đi phân tích và giải quyết các vấn đề.
+Thực tế, BA có ở trong mọi lĩnh vực, ngành nghề. Từ "business" không chỉ có nghĩa là kinh doanh hay nghiệp vụ mà còn là "vấn đề". Các bạn xem phim Mỹ hay có câu: "This is not your business!". Business đồng nghĩa với matter. Do vậy, Business Analyst hiểu rộng ra là người đi phân tích và giải quyết các vấn đề.
 
 Ở Việt Nam mình thấy chia ra rõ ràng nhất là IT BA và BA. IT BA chiếm số đông hơn hẳn và họ làm Business Analyst trong ngành IT.
 
 Nhưng BA không phải là siêu nhân, họ sẽ không thể tự chém gió ra các solutions mà không có các cộng sự bên cạnh. Người làm Business Analyst sẽ phải kết nối với rất nhiều stakeholders để đưa ra solution phù hợp nhất.
 
-> Giá trị rõ nhất mà một BA có thể mang lại đó là họ đánh giá được chính xác hiện trạng của tổ chức và hệ thống hóa được những gì cần làm để tổ chức đó phát triển hơn.
+Giá trị rõ nhất mà một BA có thể mang lại đó là họ đánh giá được chính xác hiện trạng của tổ chức và hệ thống hóa được những gì cần làm để tổ chức đó phát triển hơn.
 
-Từ khi mình còn ngồi trên ghế giảng đường đã là IT BA, nên có thể có cái kiểu "liều ăn nhiều" tức là có độ tự tin cao hơn so với BA khi tiếp cận doanh nghiệp vì mình hay dùng các công cụ phân tích cũng như các phần mềm, source code để sửa chữa và áp dụng chúng vào nghiệp vụ doanh nghiệp. Xét cho cùng chọn thêm một số công cụ phần mềm làm phân tích, thậm chí lập trình không code/ ít code mà xử lý giải thuật, thiết kế biểu mẫu, lập báo cáo tự động, v.v thì nó vẫn chủ động, dễ dàng và thuận lợi hơn nhiều so với dân CNTT đi lòng vòng trong các công cụ phần mềm, các hệ thống mà không làm chủ được công nghệ, giải thuật và kinh nghiệm không áp dụng được vào thực tiễn.
+Từ khi mình còn ngồi trên ghế giảng đường đã là IT BA, nên có thể "liều ăn nhiều" tức là có độ tự tin cao hơn so với BA khi tiếp cận doanh nghiệp vì mình hay dùng các công cụ phân tích cũng như các phần mềm, source code để sửa chữa và áp dụng chúng vào nghiệp vụ doanh nghiệp. Xét cho cùng, việc chọn thêm một số công cụ phần mềm để làm phân tích, thậm chí lập trình không code/ ít code mà xử lý giải thuật, thiết kế biểu mẫu, lập báo cáo tự động, v.v. vẫn chủ động, dễ dàng và thuận lợi hơn nhiều so với dân CNTT đi lòng vòng trong các công cụ phần mềm, các hệ thống mà không làm chủ được công nghệ, giải thuật và kinh nghiệm không áp dụng được vào thực tiễn.
 
 Sau đó, nhiệm vụ thực thi là của cả team, cả tổ chức. Và khi mọi thứ đã rõ ràng, khả năng hiện thực hóa sẽ cao hơn rất nhiều.
 
-Tiện thể, Stakeholder trong tiếng Việt nghĩa là "các bên liên quan" nhưng dịch như vậy cũng chưa sát nghĩa lắm. Cho đơn giản mà chính xác, các bạn cứ hiểu “stake” là cái cột, “holder” là người nắm giữ. Ghép hai từ lại sẽ có nghĩa là “Người nắm giữ những cái cột”. Mà cái cột thì rất quan trọng trong bất kỳ ngôi nhà nào vì chúng chống đỡ cả căn nhà. Trong dự án cũng vậy, có những người sẽ giữ vai trò quyết định rất quan trọng và họ được gọi là Stakeholders.
+Tiện thể, "Stakeholder" trong tiếng Việt nghĩa là "các bên liên quan" nhưng dịch như vậy chưa sát nghĩa lắm. Để đơn giản và chính xác, các bạn có thể hiểu "stake" là cái cọc, "holder" là người nắm giữ. Ghép hai từ lại sẽ có nghĩa là "Người nắm giữ những cái cọc". Mà cái cọc thì rất quan trọng trong bất kỳ ngôi nhà nào vì chúng chống đỡ cả căn nhà. Trong dự án cũng vậy, có những người sẽ giữ vai trò quyết định rất quan trọng và họ được gọi là Stakeholders.
 
 ![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/1a0135fe-d77e-406d-a1bf-cc123f4aece6)
 
