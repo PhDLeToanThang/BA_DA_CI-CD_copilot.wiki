@@ -56,6 +56,8 @@ Kỹ năng cần thiết cho một Business Analyst bao gồm:
 1. Sự sáng tạo và tư duy phản biện: Có khả năng tư duy sáng tạo để đề xuất những giải pháp mới và tư duy phản biện để kiểm tra tính khả thi và đảm bảo chất lượng của giải pháp.
 1. Kiến thức về quy trình kinh doanh: Hiểu biết về quy trình kinh doanh và quy trình làm việc của tổ chức để có thể tối ưu hóa và cải thiện hiệu suất.
 
+Tóm lại, vai trò của Business Analyst rất quan trọng trong việc phân tích yêu cầu, đề xuất giải pháp và hỗ trợ quyết định để đạt được mục tiêu kinh doanh của tổ chức. Họ cần có kiến thức chuyên môn, kỹ năng phân tích và giao tiếp tốt để làm việc hiệu quả với các bên liên quan và đảm bảo thành công của các dự án.
+
 **IV. Business Analyst không chỉ tồn tại trong mỗi lĩnh vực IT** 
 
 Thực tế, BA có ở trong mọi lĩnh vực, ngành nghề. Từ “business” không chỉ có nghĩa là kinh doanh hay nghiệp vụ mà còn là “vấn đề”. Các bạn xem phim Mỹ hay có câu: “This is not your business!”. Business đồng nghĩa với matter. Do vậy, Business Analyst hiểu rộng ra là người đi phân tích và giải quyết các vấn đề.
