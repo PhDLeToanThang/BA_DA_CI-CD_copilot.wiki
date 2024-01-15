@@ -19,44 +19,42 @@ Mình thấy có nhiều bạn vẫn có một số lầm tưởng như sau:
 
 **II. Một vài ví dụ điển hình**
 
-Có một công ty muốn mở rộng thị trường. Họ cần quản lý khách hàng và các cơ hội kinh doanh một cách tốt hơn. Trong thời điểm hiện tại, thay vì tất cả đều được quản lý bằng Excel, một hệ thống CRM có thể sẽ giúp họ quản lý hiệu quả hơn những thứ trên. Business Objective ở đây là muốn quản lý tốt hơn khách hàng và các cơ hội kinh doanh. BA cần phải nhìn ra điều này và cung cấp solution bằng việc áp dụng hệ thống CRM vào bộ máy hoạt động của công ty đó.
+Có một công ty muốn mở rộng thị trường. Họ cần quản lý khách hàng và cơ hội kinh doanh một cách tốt hơn. Thay vì sử dụng Excel để quản lý, họ có thể áp dụng hệ thống CRM để quản lý hiệu quả hơn. Mục tiêu kinh doanh ở đây là quản lý khách hàng và cơ hội kinh doanh một cách tốt hơn. Business Analyst cần nhận ra điều này và đề xuất giải pháp bằng cách áp dụng hệ thống CRM vào hoạt động của công ty.
 
-Tuy nhiên đời không như mơ :3
+Tuy nhiên, thực tế không đơn giản như vậy. Không phải lúc nào Business Objectives cũng rõ ràng và đơn giản. Đa phần khách hàng cũng không biết chính xác những gì họ muốn hoặc yêu cầu quá nhiều điều, làm cho công việc của Business Analyst trở nên phức tạp hơn. Để nhận ra Business Objectives chính xác của khách hàng, Business Analyst cần sử dụng nhiều công cụ phần mềm và kỹ năng phân tích.
 
-Không phải lúc nào Business Objectives cũng rõ ràng và đơn giản như vậy. Đa phần khách hàng cũng không biết bản thân họ muốn gì hoặc muốn quá nhiều từ đó khiến công việc Business Analyst cần phải có nhiều công cụ phần mềm và kỹ năng hơn nữa, để nhìn ra được đâu mới là Business Objectives thật sự của khách hàng.
+Khi khách hàng nói cần A, điều đó không nhất thiết có nghĩa là họ thiếu A hoặc thực tế họ cần B. Điều này làm cho việc phát hiện vấn đề chính xác trở nên khó khăn, và đề xuất các giải pháp phù hợp càng khó hơn. Vì vậy, "phiên dịch" không thể mô tả chính xác công việc của một Business Analyst thực thụ.
 
-Họ nói cần A không có nghĩa là họ đang thiếu A hoặc họ nói cần A nhưng thực chất lại cần B. Oái ăm chính là ở đây. Vậy muốn phát hiện chính xác vấn đề của họ đã khó, đề xuất solutions phù hợp lại càng khó hơn. Nên “phiên dịch” không phải là một từ có thể lột tả được chính xác công việc của một BA thực thụ.
+Hơn nữa, không phải lúc nào việc áp dụng một hệ thống mới cũng là phương án tốt, và sử dụng Excel cũng không phải là cách hoạt động lỗi thời. Một số tổ chức vẫn sử dụng các sheet Excel để vận hành hoạt động của họ. Vì họ đã có kinh nghiệm và biết chính xác những gì họ cần và đủ cho công việc của họ.
 
-Một điểm nữa, không phải lúc nào việc áp dụng một hệ thống mới cũng là phương án hay và sử dụng Excel cũng là cách hoạt động lỗi thời. Có một số tổ chức vận hành bộ máy hoạt động của họ chỉ với những sheet Excel. Vì họ đã “trưởng thành” và họ biết mình cần gì, bao nhiêu là đủ với họ.
-
-> Excel là một công cụ tuyệt vời với khả năng vô tận của nó. Tuy nhiên Web Excel Online có nhiều hàm thống kê hơn bản Desktop. Nếu không tin các bạn thử dùng mà xem và cho tôi hỏi câu này: Tại sao Microsoft lại duy trì sự khác biệt này giữa 2 sản phẩm Excel Desktop và Web Excel Online?
+> Excel là một công cụ tuyệt vời với khả năng vô tận của nó. Tuy nhiên, Web Excel Online cung cấp nhiều hàm thống kê hơn so với phiên bản Desktop. Nếu không tin, bạn có thể thử sử dụng và đặt câu hỏi: Tại sao Microsoft duy trì sự khác biệt này giữa hai sản phẩm Excel Desktop và Web Excel Online?
 
 
 
 **III. Business Analyst xuất hiện ở mọi ngóc ngách trong cuộc sống**
 
-Quả thực, BA tồn tại ở mọi ngóc ngách trong cuộc sống của mình. Ví dụ mình đang đi làm về, bỗng dưng xe hết xăng. Ngay lúc đó mình muốn: tìm  trạm xăng >> đổ xăng >> chạy tiếp về nhà. Vậy Business Objectives lúc này của mình sẽ là: “xe được đổ xăng để chạy tiếp về nhà” đúng không nào.
+Thực tế, Business Analyst tồn tại trong mọi khía cạnh cuộc sống. Ví dụ, khi tôi đang lái xe về nhà và xe hết xăng, Business Objectives của tôi là tìm trạm xăng, đổ xăng và tiếp tục chạy về nhà. Có nhiều giải pháp mà tôi và các bạn có thể nghĩ đến, như:
 
-Sẽ có rất nhiều Solutions mà cả mình cũng như các bạn có thể "nhảy số" ra ngay, như:
+- Đưa xe đến trạm xăng gần nhất.
+- Gọi bạn bè đến giúp.
+- Nhờ người đi đường giúp đỡ.
+- Tìm cây xăng lẻ.
+- Hoặc thậm chí gửi xe ở đâu đó, sử dụng Grab để đến trạm xăng gần nhất và mua xăng để đổ vào xe.
 
-    - Dắt bộ đến trạm xăng gần nhất.
-    - Gọi bạn bè ra ứng cứu.
-    - Nhờ nguồi dân bên đường giúp đỡ.
-    - Tìm cây xăng lẻ.
-    - Hoặc thậm chí gửi xe đâu đó, bắt Grab đến cây xăng gần nhất rồi mua bịch xăng về đổ.
+Tôi phải lựa chọn giải phán phù hợp dựa trên tình huống cụ thể và các yếu tố như thời gian, tài chính, sự an toàn và tiện lợi.
 
-Mình sẽ phải chọn xem đâu là Solution phù hợp nhất ngay lúc này và Solution này có đáp ứng được yêu cầu của các Stakeholders hay không. Stakeholders trong trường hợp này có thể là:
+Vì vậy, Business Analyst không chỉ tồn tại trong lĩnh vực công nghệ thông tin mà còn trong nhiều lĩnh vực khác như tài chính, marketing, quản lý dự án, chuỗi cung ứng, và nhiều hơn nữa. Vai trò của họ là phân tích yêu cầu, đề xuất giải pháp và hỗ trợ quyết định trong việc đạt được mục tiêu kinh doanh của tổ chức.
 
-    - Vợ con đang ở nhà chờ cơm.
-    - Đồng bọn đang chờ ở bàn nhậu.
-    - Một cuộc hẹn cà phê nào đó vào buổi tối.
-    - Hoặc mình chính là Stakeholder.
+Kỹ năng cần thiết cho một Business Analyst bao gồm:
 
-Khi đã có solution, mình phải thực hiện quá trình Transition một cách hiệu quả, tiết kiệm thời gian. Mình có thể khẩn trương dắt xe tới ngay một trạm xăng gần đó hoặc gọi đồng bọn tới giúp. Tất cả những lựa chọn này đều tùy ở bản thân mình, miễn đáp ứng được mục tiêu xe được đổ xăng để chạy về nhà là thành công.
-
-Nếu thực hiện các việc trên thì các bạn đã làm việc như một Business Analyst rồi. Chỉ khác ở chỗ không phải trong môi trường công việc, mà là trong cuộc sống thực tế thôi.
-
-
+1. Phân tích yêu cầu: Khả năng hiểu và phân tích yêu cầu của khách hàng hoặc người dùng cuối để đề xuất giải pháp phù hợp.
+1. Kiến thức về lĩnh vực: Hiểu biết sâu về lĩnh vực làm việc của tổ chức để có thể áp dụng các phương pháp và quy trình phù hợp.
+1. Kỹ năng giao tiếp: Có khả năng giao tiếp rõ ràng và hiệu quả với các bên liên quan, bao gồm khách hàng, đồng nghiệp, và nhóm phát triển.
+1. Kỹ năng phân tích và logic: Có khả năng phân tích số liệu, tìm hiểu mối quan hệ giữa các yếu tố và đưa ra những kết luận logic.
+1. Kiến thức về công nghệ: Hiểu biết về các công nghệ và công cụ phần mềm để có thể đề xuất và triển khai giải pháp kỹ thuật.
+1. Quản lý dự án: Có khả năng quản lý dự án, lập kế hoạch, theo dõi tiến độ và đảm bảo sự hoàn thành thành công của các dự án.
+1. Sự sáng tạo và tư duy phản biện: Có khả năng tư duy sáng tạo để đề xuất những giải pháp mới và tư duy phản biện để kiểm tra tính khả thi và đảm bảo chất lượng của giải pháp.
+1. Kiến thức về quy trình kinh doanh: Hiểu biết về quy trình kinh doanh và quy trình làm việc của tổ chức để có thể tối ưu hóa và cải thiện hiệu suất.
 
 **IV. Business Analyst không chỉ tồn tại trong mỗi lĩnh vực IT** 
 
