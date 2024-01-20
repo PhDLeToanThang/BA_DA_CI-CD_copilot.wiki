@@ -1,4 +1,4 @@
-
+# Chưa có kinh nghiệm làm sao ứng tuyển nghề BA
 ![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/b8589724-07b2-4e4b-b4f4-432e7075f5e6)
 
 _(ảnh từ AI: Image_Creators, tựa đề: Mới ra trường không kinh nghiệm, sao làm được Bussiness Analytics)_
