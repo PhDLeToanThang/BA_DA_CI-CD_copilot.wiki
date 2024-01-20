@@ -1,3 +1,4 @@
+# Khái niệm về BA
 **I. Khái niệm về BA**
 1. Các vấn đề mà doanh nghiệp đang gặp phải gọi chung là Business Problem - BP và doanh nghiệp có mục tiêu phải giải quyết được các vấn đề này gọi là Business Target - BT. Các mục tiêu đó có các tương tác, tác nghiệp với nhiều đối tượng "người - người - thiết bị" gọi là Business Objectives.
 
