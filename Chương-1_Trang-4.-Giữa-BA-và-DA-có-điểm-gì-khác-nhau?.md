@@ -1,3 +1,4 @@
+# Những điểm giống và khác nhau giữa BA và DA
 **I. Sự khác biệt giữa Business Analytics và Data Analytics** 
 
 Đúng như tên gọi của chúng, nhiệm vụ của Business Analytics là phân tích dưới góc nhìn kinh doanh. Trong khi đó, Data Analytics phụ trách những vấn đề liên quan đến dữ liệu. Song, không ít người nhầm lẫn giữa hai thuật ngữ này. Để tiếp nối chương trước, chúng ta hãy cùng tìm hiểu sâu hơn về sự khác biệt này dựa trên 3 khía cạnh: Key Focus (mục tiêu chính), Scope of Work (phạm vi công việc) và Requirement (yêu cầu).
