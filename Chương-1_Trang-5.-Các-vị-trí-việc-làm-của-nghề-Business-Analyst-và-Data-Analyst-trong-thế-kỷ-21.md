@@ -1,3 +1,4 @@
+# Vị trí việc làm của nghề BA và DA trong thế kỷ này
 Trong phần này, hãy cùng tìm hiểu một số định nghĩa về hai nghề Business Analyst và Data Analyst và sự khác biệt giữa chúng từ góc độ của chủ doanh nghiệp, nhà tuyển dụng và người quản lý.
 
 **I. Định nghĩa DA và BA**
