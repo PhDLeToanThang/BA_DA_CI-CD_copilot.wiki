@@ -13,8 +13,11 @@ Trong phần đầu, tôi nói về học BA, DA, IT BA và viết C.V, các yê
 
 Môn BA, DA, IT BA đòi hỏi sự sáng tạo và cách quản lý đào tạo đổi mới. Quy trình tương tác cần được thực hiện chặt chẽ và yêu cầu nhiều kỹ năng quản lý nội dung từ phía giảng viên và trung tâm đào tạo để chúng trở thành tài sản của trung tâm đào tạo và của học viên. Môn học này không được thực hiện độc lập bởi bất kỳ công ty nào hay trường đại học nào, mà chỉ có thể tham khảo và nghiên cứu để phát triển các phương pháp riêng. Vì vậy, sách điện tử tương tác là công cụ đặc biệt và hữu ích cho những yêu cầu đặc thù đó.
 
-Ví dụ, sách điện tử tương tác có tác dụng khác với sáchthông thường bằng cách cung cấp đường link URL, nhúng bài thực hành trực tuyến, và sơ đồ học tập mindmap.
+Ví dụ 1: sách điện tử tương tác có tác dụng khác với sách thông thường bằng cách cung cấp đường link URL, nhúng bài thực hành trực tuyến, và sơ đồ học tập mindmap.
 [Introduction to the JupyterLab and Jupyter Notebooks](https://jupyter.org/try-jupyter/notebooks/?path=notebooks/Intro.ipynb)
+
+Ví dụ 2: sách điện tử tương tác có các bài thực hành trực tuyến bằng cách cung cấp đường link URL, mã hoá và tích hợp nhúng các đường link vào SCORM, LMS, LCMS để học viên người dùng cần phải có Tài khoản, SMS/tOTP MFA hoặc phải có mã qrcode / pin code mới được cấp quyền token để truy cập. Ví dú trên đây tôi mở "Open Access" để chúng ta có thể truy cập dễ dàng để dể hình dung:
+[Lab 1. Comparing Machine Learning Workloads on CPU and vGPU:](https://www.atcom.vn/hol-isim/hol-2024/vlp-isim-player.htm?isim=HOL-2447-01-ISM_workloads_on_CPU_vGPU.json)
 
 Tóm lại, việc in ra giấy hoặc xuất ra file điện tử từ những tài liệu tương tác điện tử đó sẽ rất khó, vì chúng có thể tuân theo các chuẩn như SCORM, chặn download, bảo vệ bằng phần mềm an ninh web ở các cấp độ khác nhau, từ miễn phí, chặn tải xuống, chặn in ấn, cho đến chặn xuất file PDF từng phần hoặc toàn bộ file...
 
