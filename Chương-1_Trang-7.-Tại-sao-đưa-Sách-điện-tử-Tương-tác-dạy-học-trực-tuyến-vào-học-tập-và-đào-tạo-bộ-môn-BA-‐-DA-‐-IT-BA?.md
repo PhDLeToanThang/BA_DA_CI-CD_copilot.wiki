@@ -1,8 +1,12 @@
 # Lời bạt
 Sách điện tử Tương tác dạy học trực tuyến (viết tắt:SĐT-TTTT),
+
 English: Interactive Learning eBook (short-name: iLebook),
+
 Tác giả: Lê Toàn Thắng,
+
 Cung cấp ảnh: AI_Creators,
+
 Hiệu đính: Lê Anh Hà Lan, ML_7b và ChatGPT, B2T,
 
 Nói về sách điện tử và sách in giấy cũng như thư viện điện tử là nói về cách quản lý biên soạn và biên tập sách, phương thức xuất bản, và kiểm soát chất lượng nội dung trước khi đưa tới người đọc, người xem, và người lưu trữ tài liệu. Ngoài ra, còn có các khâu khác như thu hồi, sửa lỗi, hiệu đính, và nâng cấp tái bản.
