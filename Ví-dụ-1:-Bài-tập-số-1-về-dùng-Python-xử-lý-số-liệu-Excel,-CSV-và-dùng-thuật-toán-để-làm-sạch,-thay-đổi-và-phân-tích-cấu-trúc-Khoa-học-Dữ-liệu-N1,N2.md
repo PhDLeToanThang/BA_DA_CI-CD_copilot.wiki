@@ -3577,7 +3577,7 @@ plt.show()
 
 
     
-![png](output_9_0.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_9_0.png)
     
 
 
@@ -8381,277 +8381,277 @@ for i in df.select_dtypes(include="number").columns:
 
 
     
-![png](output_27_0.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_0.png)
     
 
 
 
     
-![png](output_27_1.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_1.png)
     
 
 
 
     
-![png](output_27_2.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_2.png)
     
 
 
 
     
-![png](output_27_3.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_3.png)
     
 
 
 
     
-![png](output_27_4.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_4.png)
     
 
 
 
     
-![png](output_27_5.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_5.png)
     
 
 
 
     
-![png](output_27_6.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_6.png)
     
 
 
 
     
-![png](output_27_7.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_7.png)
     
 
 
 
     
-![png](output_27_8.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_8.png)
     
 
 
 
     
-![png](output_27_9.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_9.png)
     
 
 
 
     
-![png](output_27_10.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_10.png)
     
 
 
 
     
-![png](output_27_11.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_11.png)
     
 
 
 
     
-![png](output_27_12.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_12.png)
     
 
 
 
     
-![png](output_27_13.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_13.png)
     
 
 
 
     
-![png](output_27_14.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_14.png)
     
 
 
 
     
-![png](output_27_15.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_15.png)
     
 
 
 
     
-![png](output_27_16.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_16.png)
     
 
 
 
     
-![png](output_27_17.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_17.png)
     
 
 
 
     
-![png](output_27_18.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_18.png)
     
 
 
 
     
-![png](output_27_19.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_19.png)
     
 
 
 
     
-![png](output_27_20.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_20.png)
     
 
 
 
     
-![png](output_27_21.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_21.png)
     
 
 
 
     
-![png](output_27_22.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_22.png)
     
 
 
 
     
-![png](output_27_23.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_23.png)
     
 
 
 
     
-![png](output_27_24.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_24.png)
     
 
 
 
     
-![png](output_27_25.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_25.png)
     
 
 
 
     
-![png](output_27_26.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_26.png)
     
 
 
 
     
-![png](output_27_27.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_27.png)
     
 
 
 
     
-![png](output_27_28.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_28.png)
     
 
 
 
     
-![png](output_27_29.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_29.png)
     
 
 
 
     
-![png](output_27_30.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_30.png)
     
 
 
 
     
-![png](output_27_31.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_31.png)
     
 
 
 
     
-![png](output_27_32.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_32.png)
     
 
 
 
     
-![png](output_27_33.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_33.png)
     
 
 
 
     
-![png](output_27_34.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_34.png)
     
 
 
 
     
-![png](output_27_35.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_35.png)
     
 
 
 
     
-![png](output_27_36.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_36.png)
     
 
 
 
     
-![png](output_27_37.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_37.png)
     
 
 
 
     
-![png](output_27_38.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_38.png)
     
 
 
 
     
-![png](output_27_39.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_39.png)
     
 
 
 
     
-![png](output_27_40.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_40.png)
     
 
 
 
     
-![png](output_27_41.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_41.png)
     
 
 
 
     
-![png](output_27_42.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_42.png)
     
 
 
 
     
-![png](output_27_43.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_43.png)
     
 
 
 
     
-![png](output_27_44.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_44.png)
     
 
 
 
     
-![png](output_27_45.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_27_45.png)
     
 
 
@@ -8695,277 +8695,277 @@ for col in df.select_dtypes(include="number").columns:
 
 
     
-![png](output_29_0.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_0.png)
     
 
 
 
     
-![png](output_29_1.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_1.png)
     
 
 
 
     
-![png](output_29_2.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_2.png)
     
 
 
 
     
-![png](output_29_3.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_3.png)
     
 
 
 
     
-![png](output_29_4.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_4.png)
     
 
 
 
     
-![png](output_29_5.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_5.png)
     
 
 
 
     
-![png](output_29_6.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_6.png)
     
 
 
 
     
-![png](output_29_7.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_7.png)
     
 
 
 
     
-![png](output_29_8.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_8.png)
     
 
 
 
     
-![png](output_29_9.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_9.png)
     
 
 
 
     
-![png](output_29_10.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_10.png)
     
 
 
 
     
-![png](output_29_11.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_11.png)
     
 
 
 
     
-![png](output_29_12.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_12.png)
     
 
 
 
     
-![png](output_29_13.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_13.png)
     
 
 
 
     
-![png](output_29_14.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_14.png)
     
 
 
 
     
-![png](output_29_15.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_15.png)
     
 
 
 
     
-![png](output_29_16.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_16.png)
     
 
 
 
     
-![png](output_29_17.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_17.png)
     
 
 
 
     
-![png](output_29_18.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_18.png)
     
 
 
 
     
-![png](output_29_19.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_19.png)
     
 
 
 
     
-![png](output_29_20.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_20.png)
     
 
 
 
     
-![png](output_29_21.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_21.png)
     
 
 
 
     
-![png](output_29_22.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_22.png)
     
 
 
 
     
-![png](output_29_23.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_23.png)
     
 
 
 
     
-![png](output_29_24.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_24.png)
     
 
 
 
     
-![png](output_29_25.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_25.png)
     
 
 
 
     
-![png](output_29_26.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_26.png)
     
 
 
 
     
-![png](output_29_27.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_27.png)
     
 
 
 
     
-![png](output_29_28.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_28.png)
     
 
 
 
     
-![png](output_29_29.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_29.png)
     
 
 
 
     
-![png](output_29_30.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_30.png)
     
 
 
 
     
-![png](output_29_31.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_31.png)
     
 
 
 
     
-![png](output_29_32.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_32.png)
     
 
 
 
     
-![png](output_29_33.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_33.png)
     
 
 
 
     
-![png](output_29_34.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_34.png)
     
 
 
 
     
-![png](output_29_35.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_35.png)
     
 
 
 
     
-![png](output_29_36.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_36.png)
     
 
 
 
     
-![png](output_29_37.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_37.png)
     
 
 
 
     
-![png](output_29_38.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_38.png)
     
 
 
 
     
-![png](output_29_39.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_39.png)
     
 
 
 
     
-![png](output_29_40.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_40.png)
     
 
 
 
     
-![png](output_29_41.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_41.png)
     
 
 
 
     
-![png](output_29_42.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_42.png)
     
 
 
 
     
-![png](output_29_43.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_43.png)
     
 
 
 
     
-![png](output_29_44.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_44.png)
     
 
 
 
     
-![png](output_29_45.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_29_45.png)
     
 
 
@@ -12275,277 +12275,277 @@ for i in df.select_dtypes(include="number").columns:
 
 
     
-![png](output_33_0.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_0.png)
     
 
 
 
     
-![png](output_33_1.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_1.png)
     
 
 
 
     
-![png](output_33_2.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_2.png)
     
 
 
 
     
-![png](output_33_3.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_3.png)
     
 
 
 
     
-![png](output_33_4.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_4.png)
     
 
 
 
     
-![png](output_33_5.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_5.png)
     
 
 
 
     
-![png](output_33_6.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_6.png)
     
 
 
 
     
-![png](output_33_7.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_7.png)
     
 
 
 
     
-![png](output_33_8.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_8.png)
     
 
 
 
     
-![png](output_33_9.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_9.png)
     
 
 
 
     
-![png](output_33_10.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_10.png)
     
 
 
 
     
-![png](output_33_11.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_11.png)
     
 
 
 
     
-![png](output_33_12.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_12.png)
     
 
 
 
     
-![png](output_33_13.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_13.png)
     
 
 
 
     
-![png](output_33_14.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_14.png)
     
 
 
 
     
-![png](output_33_15.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_15.png)
     
 
 
 
     
-![png](output_33_16.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_16.png)
     
 
 
 
     
-![png](output_33_17.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_17.png)
     
 
 
 
     
-![png](output_33_18.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_18.png)
     
 
 
 
     
-![png](output_33_19.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_19.png)
     
 
 
 
     
-![png](output_33_20.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_20.png)
     
 
 
 
     
-![png](output_33_21.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_21.png)
     
 
 
 
     
-![png](output_33_22.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_22.png)
     
 
 
 
     
-![png](output_33_23.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_23.png)
     
 
 
 
     
-![png](output_33_24.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_24.png)
     
 
 
 
     
-![png](output_33_25.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_25.png)
     
 
 
 
     
-![png](output_33_26.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_26.png)
     
 
 
 
     
-![png](output_33_27.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_27.png)
     
 
 
 
     
-![png](output_33_28.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_28.png)
     
 
 
 
     
-![png](output_33_29.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_29.png)
     
 
 
 
     
-![png](output_33_30.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_30.png)
     
 
 
 
     
-![png](output_33_31.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_31.png)
     
 
 
 
     
-![png](output_33_32.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_32.png)
     
 
 
 
     
-![png](output_33_33.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_33.png)
     
 
 
 
     
-![png](output_33_34.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_34.png)
     
 
 
 
     
-![png](output_33_35.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_35.png)
     
 
 
 
     
-![png](output_33_36.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_36.png)
     
 
 
 
     
-![png](output_33_37.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_37.png)
     
 
 
 
     
-![png](output_33_38.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_38.png)
     
 
 
 
     
-![png](output_33_39.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_39.png)
     
 
 
 
     
-![png](output_33_40.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_40.png)
     
 
 
 
     
-![png](output_33_41.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_41.png)
     
 
 
 
     
-![png](output_33_42.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_42.png)
     
 
 
 
     
-![png](output_33_43.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_43.png)
     
 
 
 
     
-![png](output_33_44.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_44.png)
     
 
 
 
     
-![png](output_33_45.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_33_45.png)
     
 
 
@@ -12584,271 +12584,271 @@ for i in ['S01', 'S02', 'S03', 'S04', 'S05', 'S06', 'S07', 'S08', 'S09',
 
 
     
-![png](output_35_0.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_0.png)
     
 
 
 
     
-![png](output_35_1.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_1.png)
     
 
 
 
     
-![png](output_35_2.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_2.png)
     
 
 
 
     
-![png](output_35_3.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_3.png)
     
 
 
 
     
-![png](output_35_4.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_4.png)
     
 
 
 
     
-![png](output_35_5.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_5.png)
     
 
 
 
     
-![png](output_35_6.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_6.png)
     
 
 
 
     
-![png](output_35_7.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_7.png)
     
 
 
 
     
-![png](output_35_8.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_8.png)
     
 
 
 
     
-![png](output_35_9.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_9.png)
     
 
 
 
     
-![png](output_35_10.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_10.png)
     
 
 
 
     
-![png](output_35_11.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_11.png)
     
 
 
 
     
-![png](output_35_12.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_12.png)
     
 
 
 
     
-![png](output_35_13.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_13.png)
     
 
 
 
     
-![png](output_35_14.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_14.png)
     
 
 
 
     
-![png](output_35_15.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_15.png)
     
 
 
 
     
-![png](output_35_16.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_16.png)
     
 
 
 
     
-![png](output_35_17.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_17.png)
     
 
 
 
     
-![png](output_35_18.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_18.png)
     
 
 
 
     
-![png](output_35_19.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_19.png)
     
 
 
 
     
-![png](output_35_20.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_20.png)
     
 
 
 
     
-![png](output_35_21.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_21.png)
     
 
 
 
     
-![png](output_35_22.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_22.png)
     
 
 
 
     
-![png](output_35_23.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_23.png)
     
 
 
 
     
-![png](output_35_24.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_24.png)
     
 
 
 
     
-![png](output_35_25.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_25.png)
     
 
 
 
     
-![png](output_35_26.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_26.png)
     
 
 
 
     
-![png](output_35_27.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_27.png)
     
 
 
 
     
-![png](output_35_28.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_28.png)
     
 
 
 
     
-![png](output_35_29.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_29.png)
     
 
 
 
     
-![png](output_35_30.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_30.png)
     
 
 
 
     
-![png](output_35_31.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_31.png)
     
 
 
 
     
-![png](output_35_32.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_32.png)
     
 
 
 
     
-![png](output_35_33.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_33.png)
     
 
 
 
     
-![png](output_35_34.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_34.png)
     
 
 
 
     
-![png](output_35_35.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_35.png)
     
 
 
 
     
-![png](output_35_36.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_36.png)
     
 
 
 
     
-![png](output_35_37.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_37.png)
     
 
 
 
     
-![png](output_35_38.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_38.png)
     
 
 
 
     
-![png](output_35_39.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_39.png)
     
 
 
 
     
-![png](output_35_40.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_40.png)
     
 
 
 
     
-![png](output_35_41.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_41.png)
     
 
 
 
     
-![png](output_35_42.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_42.png)
     
 
 
 
     
-![png](output_35_43.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_43.png)
     
 
 
 
     
-![png](output_35_44.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_35_44.png)
     
 
 
@@ -12941,7 +12941,7 @@ plt.show()
 
 
     
-![png](output_38_0.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_38_0.png)
     
 
 
@@ -13221,7 +13221,7 @@ plt.show()
 
 
     
-![png](output_49_0.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_49_0.png)
     
 
 
@@ -13329,7 +13329,7 @@ sns.heatmap(corr, cmap='RdBu', vmin=1, vmax=1, annot=True, annot_kws={'fontsize'
 
 
     
-![png](output_54_1.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_54_1.png)
     
 
 
@@ -13467,7 +13467,7 @@ plt.show()
 
 
     
-![png](output_58_0.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_58_0.png)
     
 
 
@@ -13564,7 +13564,7 @@ analyze_lottery_numbers(df, latest_date)
 
 
     
-![png](output_61_0.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_61_0.png)
     
 
 
@@ -13812,7 +13812,7 @@ plt.show()
 
 
     
-![png](output_67_0.png)
+![png](https://raw.githubusercontent.com/PhDLeToanThang/BA_DA_CI-CD_copilot/main/images/output_67_0.png)
     
 
 
