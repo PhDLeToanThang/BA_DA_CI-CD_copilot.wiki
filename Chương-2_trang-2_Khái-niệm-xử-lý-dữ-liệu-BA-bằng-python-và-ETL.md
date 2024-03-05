@@ -69,7 +69,7 @@ _Ví dụ:_ dữ liệu cảm biến từ các thiết bị IoT, dữ liệu gia
 
 **II.Dữ liệu ngoại suy (Extrapolated data)** là dạng dữ liệu được dự đoán và ước lượng dựa trên các xu hướng và mô hình dữ liệu hiện có. 
 _
-Ví dụ_: dự báo thời tiết dựa trên dữ liệu quá khứ, dự báo doanh thu dựa trên dữ liệu bán hàng trước đó
+Ví dụ:_ dự báo thời tiết dựa trên dữ liệu quá khứ, dự báo doanh thu dựa trên dữ liệu bán hàng trước đó
 
 **Các nhóm dữ liệu ngoại suy** thông thường bao gồm:
 
@@ -82,13 +82,14 @@ _Ví dụ:_ dự báo doanh thu, dự báo lưu lượng truy c2. ập trang web
 _Ví dụ:_ dữ liệu từ mô hình học máy, dữ liệu từ mô phỏng thử nghiệm.
 
 **3.Dữ liệu tương lai:** Dữ liệu được dự đoán cho các sự kiện tương lai dựa trên các yếu tố hiện tại và xu hướng dữ liệu. 
-Ví dụ: dự đoán giá cổ phiếu, dự đoán trạng thái sức khỏe của hệ thống.
+
+_Ví dụ:_ dự đoán giá cổ phiếu, dự đoán trạng thái sức khỏe của hệ thống.
 
 Nhờ quá trình ETL, chúng ta có thể xử lý, chuyển đổi và tận dụng các loại dữ liệu khác nhau để đáp ứng nhu cầu phân tích và quản lý trong các ứng dụng và hệ thống thông tin.......
 
 <h2><b>2.Đây là sơ đồ ETL</b></h2><br>
 
-![image.png](attachment:0a390985-c3de-4520-8543-29b304dc706d.png)
+![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/ab9aabe9-5e09-4583-800e-5bda7a0033c8)
 
 **1.Trích xuất (Extract):**
 
@@ -130,17 +131,19 @@ Nếu bạn muốn xây dựng trình quét web *(có mật khẩu xác thực h
 
 Trong hướng dẫn này, tôi sẽ tập trung cụ thể vào việc phân tích cú pháp tệp **HTML, HTML5** mẫu bằng Python và sử dụng thư viện *BeautifulSoup4, Selenium* để hiển thị các trang động, kiểm tra dữ liệu trực quan **"Data Visualization"** cũng như làm sạch **"data cleansing"**, phân tích thống kế dữ liệu theo nhiều chiều **"Data cube"**, xây dựng Dữ liệu chuẩn theo mô hình Tập trung Kho Dữ liệu hợp nhất thành **Staging DB và Master DB** để thực hiện **ELT xuất Dữ liệu** sang Hệ thống Phân tích Dữ liệu **"Analytics Servers"** và tạo kết nối sang hệ thống Báo cáo Doanh nghiệp **"Power BI Report Server"** thông qua các mẫu báo cáo **PBI Dashboard**.
 
-# Sử dụng Python để viết ETL trong Business Analytics. Dưới đây là sơ đồ đơn giản:
+# Sử dụng Python để viết ETL trong Business Analytics.
 
-![image.png](attachment:5381916d-13a7-4c4e-9c5c-22ee441fb654.png)
+_Dưới đây là sơ đồ đơn giản:_
+
+![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/bee80a5c-7ed6-4166-9192-84ea55139666)
 
 Python được sử dụng để triển khai các bước ETL trong Business Analytics, Cụ thể:
 
 **1.Trích xuất (Python):** Sử dụng các thư viện Python để truy xuất dữ liệu từ nguồn khác nhau như cơ sở dữ liệu, tệp tin, API, v.
 
-**2.Biến đổ:** Sử dụng Python để làm sạch dữ liệu, áp dụng các quy tắc và tiêu chuẩn hóa dữ liệu, tính toán các chỉ số mới và thực hiện các phép biến đổi.
+**2.Biến đổ (Python):** Sử dụng Python để làm sạch dữ liệu, áp dụng các quy tắc và tiêu chuẩn hóa dữ liệu, tính toán các chỉ số mới và thực hiện các phép biến đổi.
 
-**3.Tải:** Sử dụng Python để tạo cấu trúc dữ liệu mục tiêu như cơ sở dữ liệu và tải dữ liệu đã được biến đổi vào đó.
+**3.Tải (Python):** Sử dụng Python để tạo cấu trúc dữ liệu mục tiêu như cơ sở dữ liệu và tải dữ liệu đã được biến đổi vào đó.
 
 Python là một ngôn ngữ lập trình phổ biến trong việc xử lý dữ liệu và có nhiều thư viện hỗ trợ cho ETL trong Business Analytics như Pandas, NumPy, SQLAlchemy, và PySpark.
 
