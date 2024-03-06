@@ -54,7 +54,7 @@ _Ví dụ:_ dữ liệu về doanh số bán hàng theo tháng, dữ liệu lưu
 
 _Ví dụ:_ dữ liệu hình ảnh từ camera giám sát, dữ liệu hình ảnh y tế.
 
-**6.Dữ liệu âm thanh (Audio data):** Nhóm dữ liệu này liên quan đến âm thanh và có thể được nội suy để tái tạo hoặc dự đoán các giá trị âm thanh ch_ưa được biết. 
+**6.Dữ liệu âm thanh (Audio data):** Nhóm dữ liệu này liên quan đến âm thanh và có thể được nội suy để tái tạo hoặc dự đoán các giá trị âm thanh chưa được biết. 
 
 _Ví dụ:_ dữ liệu âm thanh từ microphone, dữ liệu từ bộ nhận diện giọng nói.
 
