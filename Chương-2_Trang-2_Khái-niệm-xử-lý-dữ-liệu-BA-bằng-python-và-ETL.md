@@ -12,7 +12,7 @@
 
 **3. Tải "Load":** Sau khi dữ liệu đã được biến đổi, quá trình tải dữ liệu đưa dữ liệu đã biến đổi vào hệ thống lưu trữ hoặc cơ sở dữ liệu phục vụ cho mục đích phân tích và báo cáo. Quá trình tải có thể bao gồm việc tạo các bảng, cập nhật cơ sở dữ liệu, và xây dựng các chỉ mục để tối ưu hóa truy vấn dữ liệu.
 
-**- Vai trò của ETL trong Business Analytics là đảm bảo rằng dữ liệu được chuẩn hóa, phù hợp và sẵn sàng để được phân tích và tạo ra thông tin hữu ích để hỗ trợ quá trình ra quyết địnhKinh doanh>. ETL đóng vai trò quan trọng trong việc xây dựng và duy trì nền tảng dữ liệu cho các hoạt động phân tích và báo cáo trong lĩnh vực Busiess Analytic.**
+**- Vai trò của ETL trong Business Analytics là đảm bảo rằng dữ liệu được chuẩn hóa, phù hợp và sẵn sàng để được phân tích và tạo ra thông tin hữu ích để hỗ trợ quá trình ra quyết định Kinh doanh. ETL đóng vai trò quan trọng trong việc xây dựng và duy trì nền tảng dữ liệu cho các hoạt động phân tích và báo cáo trong lĩnh vực Busiess Analytic.**
 
 <h2><b>1. ETL có thể xử lý các dạng dữ liệu gì</b></h2>
 
@@ -75,7 +75,7 @@ Ví dụ:_ dự báo thời tiết dựa trên dữ liệu quá khứ, dự báo
 
 **1.Dữ liệu dự báo:** Dữ liệu được ước lượng trong tương lai dựa trên quá khứ và các yếu tố dự đoán khác. 
 
-_Ví dụ:_ dự báo doanh thu, dự báo lưu lượng truy c2. ập trang web.
+_Ví dụ:_ dự báo doanh thu, dự báo lưu lượng truy cập trang web.
 
 **2.Dữ liệu mô hình:** Dữ liệu được tạo ra từ các mô hình dự đoán hoặc mô phỏng. 
 
@@ -139,7 +139,7 @@ _Dưới đây là sơ đồ đơn giản:_
 
 Python được sử dụng để triển khai các bước ETL trong Business Analytics, Cụ thể:
 
-**1.Trích xuất (Python):** Sử dụng các thư viện Python để truy xuất dữ liệu từ nguồn khác nhau như cơ sở dữ liệu, tệp tin, API, v.
+**1.Trích xuất (Python):** Sử dụng các thư viện Python để truy xuất dữ liệu từ nguồn khác nhau như cơ sở dữ liệu, tệp tin, API, v.v
 
 **2.Biến đổ (Python):** Sử dụng Python để làm sạch dữ liệu, áp dụng các quy tắc và tiêu chuẩn hóa dữ liệu, tính toán các chỉ số mới và thực hiện các phép biến đổi.
 
