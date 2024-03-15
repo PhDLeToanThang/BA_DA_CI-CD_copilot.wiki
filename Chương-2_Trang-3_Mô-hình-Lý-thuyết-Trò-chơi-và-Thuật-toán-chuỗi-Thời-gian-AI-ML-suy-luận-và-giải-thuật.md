@@ -1,6 +1,6 @@
 # Mô hình Lý thuyết Trò chơi và Thuật toán chuỗi Thời gian AI/ML suy luận và giải thuật
 
-Câu hỏi đố từ VTC:
+**Câu hỏi đố 1:**
 Là một thợ sửa khóa, tôi hiểu khó khăn mà bạn đang gặp phải trong việc tìm ra mã số chính xác cho cái khóa. 
 Hãy để tôi phân tích các gợi ý đã được cung cấp và xem liệu tôi có thể giúp bạn tìm ra các con số phù hợp cho mã khóa.
 
@@ -15,7 +15,7 @@ Dựa trên các gợi ý đã được cung cấp, chúng ta có thông tin nh�
 326: Hai số chính xác và ở đúng vị trí.
 
 
-<b>Câu trả lời bằng Tư duy:</b>
+**Câu trả lời bằng Tư duy:**
 
 Hãy phân tích các gợi ý này và cố gắng suy luận mã số chính xác:
 
@@ -40,3 +40,5 @@ Dựa trên những suy luận này, các tổ hợp có thể cho mã khóa là
 Hãy thử từng tổ hợp này một cách tuần tự và xem liệu có tổ hợp nào mở khóa được không. Hãy nhớ thử các tổ hợp theo các thứ tự khác nhau nếu cần thiết.
 
 Chúc may mắn! Hãy cho tôi biết nếu bạn cần thêm sự trợ giúp.
+
+
