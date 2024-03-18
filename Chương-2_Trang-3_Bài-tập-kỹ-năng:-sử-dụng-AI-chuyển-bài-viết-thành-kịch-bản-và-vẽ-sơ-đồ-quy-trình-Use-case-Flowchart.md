@@ -1,3 +1,5 @@
+# Bài tập kỹ năng: sử dụng AI chuyển bài viết thành kịch bản và vẽ sơ đồ quy trình Use case Flowchart
+
 **Phần 1. Lý thuyết:**
 
 _Tham khảo:_ [Use PlantUML in draw.io](https://www.drawio.com/blog/plantuml#:~:text=Insert%20a%20PlantUML%20diagram&text=In%20the%20draw.io%20editor,or%20Text)%20and%20click%20Insert)
