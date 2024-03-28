@@ -13,7 +13,7 @@ Bằng cách hoàn thành đoạn mã này, bạn sẽ hiểu được sự khá
 **Vòng lặp while (Vòng lặp điều khiển theo điều kiện)**: 
 Vòng lặp được điều khiển theo điều kiện, chẳng hạn như vòng lặp While tiếp tục diễn ra trong khi một điều kiện nhất định là đúng. Ngay khi điều kiện trở thành sai, vòng lặp sẽ ngừng lặp. Trong trường hợp của chúng tôi, khi tạo một số ngẫu nhiên, chúng tôi sẽ kiểm tra xem số mới chưa được chọn hay không. Nếu có thì chúng tôi sẽ tạo một số mới và tiếp tục làm như vậy cho đến khi chúng tôi nhận được một số chưa được chọn.
 
-```
+```python
 #Lottery Numbers - www.101computing.net/lottery-numbers
 
 import random
