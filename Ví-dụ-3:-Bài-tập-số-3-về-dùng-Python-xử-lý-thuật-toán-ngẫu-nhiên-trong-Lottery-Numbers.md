@@ -1,8 +1,11 @@
 _Ví dụ 3: Bài tập số 3 về dùng Python xử lý thuật toán ngẫu nhiên trong Lottery Numbers_
 
 # Power 7 Ball 55 - Lottery Numbers:
+
+**Power 7 Ball 55 - Lottery Numbers:**
+
 ```python
-#Power 7 Ball 55 - Lottery Numbers:
+
 import random
 
 #Initialise an empty list that will be used to store the 6 lucky numbers!
