@@ -8,7 +8,7 @@
 
 **Mục tiêu học tập:**
 
-Tôi đang có hơn  dòng giá trị lottery đã quay sau đây:
+Tôi đang có hơn 50 dòng giá trị lottery đã quay sau đây:
 ```sql
 Kỳ quay thưởng #00966 ngày 05/12/2023 02 04 19 32 35 39|49
 Kỳ quay thưởng #00967 ngày 07/12/2023 09 13 28 33 50 53|47
@@ -100,7 +100,7 @@ from tensorflow.keras.layers import Dense, Input
 
 # Dữ liệu kỳ quay thưởng đã có
 lottery_data = [
-	[2, 4, 19, 32, 35, 39, 49], 
+    [2, 4, 19, 32, 35, 39, 49], 
     [9, 13, 28, 33, 50, 53, 47],  
     [6, 9, 26, 27, 34, 47, 41], 
     [6, 7, 16, 21, 34, 50, 31], 
@@ -150,7 +150,7 @@ lottery_data = [
     [1, 8, 13, 16, 38, 44, 47], 
     [1, 7, 18, 26, 38, 49, 21], 
     [14, 17, 27, 38, 54, 55, 21]
-	]
+]
 
 # Chuyển đổi dữ liệu thành dạng numpy array
 lottery_data = np.array(lottery_data)
@@ -190,5 +190,3 @@ print(rounded_predictions)
 ```
 
 ![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/1d947233-09aa-425d-bb61-be1aaad87b39)
-
-
