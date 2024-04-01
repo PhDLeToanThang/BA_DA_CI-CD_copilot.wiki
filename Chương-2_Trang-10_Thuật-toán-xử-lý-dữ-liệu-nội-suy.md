@@ -35,8 +35,21 @@ Quy tắc: Số trong ô cột giữa bằng tổng hai số ở hai ô cột b�
 
 # Bài tập LotteryAi: là trí tuệ nhân tạo dự đoán xổ số sử dụng công nghệ học máy để dự đoán số trúng thưởng của Lý thuyết trò chơi
 
-```python
+**Cấu trúc và nội dung dữ liệu file LotteryAi.csv:**
 
+```csv
+2;4;19;32;35;39;49
+9;13;28;33;50;53;47
+6;9;26;27;34;47;41
+6;7;16;21;34;50;31
+1;12;23;43;48;52;30
+13;15;21;26;34;35;45
+11;14;15;24;34;53;18
+9;31;39;41;47;48;3
+```
+**Nội dung code hàm python xây dựng LotteryAI:**
+
+```python
 !pip install numpy tensorflow keras art text2art
 
 # Import necessary libraries
