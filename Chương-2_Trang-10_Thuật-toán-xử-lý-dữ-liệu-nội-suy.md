@@ -23,9 +23,12 @@ Vậy lời giải cuối cùng là: 8, 2, 60, 6, 4, 20, 7, 3, 9.
 
 **Cách 3:**
 Dựa vào quy tắc của các chữ số đã cho, ta có thể giải câu đố như sau:
+
 Hàng 1: 8 | 2 | 60
+
 Hàng 2: 6 | 4 | 20
+
 Hàng 3: 7 | 3 | ?
+
 Quy tắc: Số trong ô cột giữa bằng tổng hai số ở hai ô cột bên cạnh.
-Áp dụng quy tắc này vào hàng 3, ta có:
-7 + 3 = 10
+Áp dụng quy tắc này vào hàng 3, ta có: 7 + 3 = 10
