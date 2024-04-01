@@ -1,3 +1,5 @@
+# Dữ liệu Nội suy và Thuật toán:
+
 Câu đố đưa ra 9 ô vuông, mỗi ô tương ứng với một chữ số. Với 8 chữ số cho trước gồm: 8, 2, 60, 6, 4, 20, 7, 3. Nhiệm vụ của bạn hãy tìm và điền con số thích hợp vào ô trống trong hình vuông có dấu hỏi chấm sao cho đúng quy tắc.
 
 Câu đố khó này khiến bạn phải đau đầu và suy nghĩ không ngừng về lời giải. Bạn hãy suy nghĩ thật kỹ lưỡng để tìm ra chữ số còn thiếu và giải thích quy luật của chúng. 
@@ -14,7 +16,16 @@ Dựa vào quy luật trên, ta có thể suy ra rằng chữ số tiếp theo s
 
 Vậy lời giải cuối cùng là: 8, 2, 60, 6, 4, 20, 7, 3, 9.
 
-** Cách 2:**
+**Cách 2:**
 8×8-2×2=60
 6×6-4×4=20
 7×7-3×3=40
+
+**Cách 3:**
+Dựa vào quy tắc của các chữ số đã cho, ta có thể giải câu đố như sau:
+Hàng 1: 8 | 2 | 60
+Hàng 2: 6 | 4 | 20
+Hàng 3: 7 | 3 | ?
+Quy tắc: Số trong ô cột giữa bằng tổng hai số ở hai ô cột bên cạnh.
+Áp dụng quy tắc này vào hàng 3, ta có:
+7 + 3 = 10
