@@ -57,3 +57,5 @@ Như vậy, việc còn lại là chúng ta tìm tool chuẩn để copy/paste v
 Sau khi copy/paste nội dung plantuml vào thì kết quả vẫn hiện bình thường, chúng ta có thể export ra ảnh để làm tài liệu.
 
 Việc sau này, chúng ta chỉ cần lưu văn bản đoạn mã plantuml thay vì lưu ảnh tài liệu.
+
+![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/6590d3cf-253e-4270-a35f-d600bd948076)
