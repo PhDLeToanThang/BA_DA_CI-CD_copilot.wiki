@@ -7,7 +7,7 @@ vẽ giúp tôi Quy trình nâng cấp vcenter và esxi host phiên bản 7.0u3 
 nâng lên vcenter 8.0u2 theo flowchart mermaid graph?
 ```
 
-**Ghi chú: **Khi trả lời của AI đưa ra, có thể kết quả vẫn mắc sai lỗi thoe chuẩn cơ bản "Không được dùng các biến giá trị trùng với các hàm thủ tục có tên như: Start, Beggin, End, ...
+**Ghi chú:** Khi trả lời của AI đưa ra, có thể kết quả vẫn mắc sai lỗi thoe chuẩn cơ bản "Không được dùng các biến giá trị trùng với các hàm thủ tục có tên như: Start, Beggin, End, ...
 
 ví dụ: 
 
