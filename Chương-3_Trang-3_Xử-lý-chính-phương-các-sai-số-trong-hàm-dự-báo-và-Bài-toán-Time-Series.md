@@ -88,3 +88,28 @@ print("Giá trị res2:", res2)
 kết quả tính ra là: Giá trị res2: [77 61 44 13 11 10] ; nhưng tôi làm thủ công từng con số thì lại phải ra là: Giá trị res2: [4, 5, 28, 13, 24, 43]?  Xin lỗi vì sự nhầm lẫn. Tôi đã hiểu vấn đề gây ra sự không chính xác trong kết quả tính toán của hàm tam_xuat.
 
 Có một số điểm cần được sửa đổi trong hàm tam_xuat để đạt được kết quả như bạn mong muốn. Hãy sử dụng phiên bản cập nhật của hàm tam_xuat dưới đây:
+
+import numpy as np
+
+def tam_xuat(pre2, res1, pre1):
+    # Tính giá trị trung bình của pre2 và res1
+    mean_pre2 = np.mean(pre2)
+    mean_res1 = np.mean(res1)
+
+    # Tính mảng res2 dựa trên từng phần tử của pre2, res1 và pre1
+    res2 = [(pre2[i] * mean_res1) / pre1[i] for i in range(len(pre2))]
+    
+    # Áp dụng giá trị trung bình và trị tuyệt đối cho từng phần tử của res2
+    res2 = [np.abs(np.round(val).astype(int)) for val in res2]
+    
+    return res2
+
+pre2 = [4, 5, 13, 19, 27, 37]
+res1 = [3, 11, 15, 17, 24, 35]
+pre1 = [4, 5, 7, 24, 27, 30]
+
+res2 = tam_xuat(pre2, res1, pre1)
+print("Giá trị res2:", res2)
+
+#Giá trị res2: [4, 5, 28, 13, 24, 43]
+Giá trị res2: [18, 18, 32, 14, 18, 22]
