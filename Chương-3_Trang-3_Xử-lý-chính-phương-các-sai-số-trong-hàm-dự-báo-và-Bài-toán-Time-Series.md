@@ -1,8 +1,8 @@
 # Sai số trong dự báo Predict và Forcast là gì?
 
-_Ví dụ: Predicted Numbers do Tensoflow sau train ML: 3/4/2024: 2, 26, 28, 40, 41, 45 | ket qua that: 07, 11, 14, 22, 29, 34
+_Ví dụ: Predicted Numbers do Tensoflow sau train ML: 3/4/2024: 2, 26, 28, 40, 41, 45 | ket qua that: 07, 11, 14, 22, 29, 34_
 
-                                        MAE = (|2 - 7| + |26 - 11| + |28 - 14| + |40 - 22| + |41 - 29| + |45 - 34|) / 6
+                                       MAE = (|2 - 7| + |26 - 11| + |28 - 14| + |40 - 22| + |41 - 29| + |45 - 34|) / 6
                                                         MAE = (5 + 5 + 4 + 18 + 12 + 11) / 6 = 55 / 6 ≈ 9.166
 
 -> Sai số của Predicted Numbers do Tensoflow tính giá trị trung bình sau khi train Machine Learning ? và cẩn điều chỉnh như thế nào cho kết quả chính xác hơn?
@@ -28,3 +28,63 @@ Vậy, sai số trung bình tuyệt đối (MAE) của dự đoán của TensorF
 - Kiểm tra lại dữ liệu: Xem xét xem dữ liệu có vấn đề gì không, ví dụ như có giá trị ngoại lai (outliers) hay không.
 - Sử dụng kỹ thuật tăng cường dữ liệu (data augmentation): Áp dụng các phép biến đổi dữ liệu như xoay, phóng to, thu nhỏ, lật hình ảnh, để tăng cường dữ liệu huấn luyện và giảm overfitting. 
 - Có thể cần thử nghiệm và điều chỉnh nhiều phương pháp khác nhau để đạt được độ chính xác mong muốn cho mô hình của bạn.
+
+# Đề xuất một số phương pháp điều chỉnh chính phương sau (kết quả chính xác hay không vẫn là ngẫu nhiên):
+
+```python
+import numpy as np
+
+def tam_xuat(pre2, res1, pre1):
+    # Tính giá trị trung bình của pre2 và res1
+    mean_pre2 = np.mean(pre2)
+    mean_res1 = np.mean(res1)
+    
+    # Tính giá trị truyền thống tam xuất
+    res2 = (mean_pre2 * mean_res1) / pre1
+    
+    # Áp dụng giá trị trung bình và trị tuyệt đối cho res2
+    res2 = np.abs(res2)
+    
+    # Làm tròn giá trị res2 thành số nguyên
+    res2 = np.round(res2).astype(int)
+    
+    return res2
+
+pre2 = [4, 5, 13, 19, 27, 37]
+res1 = [3, 11, 15, 17, 24, 35]
+pre1 = [4, 5, 7, 24, 27, 30]
+
+res2 = tam_xuat(pre2, res1, pre1)
+print("Giá trị res2:", res2)
+```
+Giá trị res2: [77 61 44 13 11 10]
+
+Hãy giải thích và tìm ra sai số sau khi tôi dùng hàm của bạn viết:
+import numpy as np
+
+def tam_xuat(pre2, res1, pre1):
+# Tính giá trị trung bình của pre2 và res1
+mean_pre2 = np.mean(pre2)
+mean_res1 = np.mean(res1)
+
+less
+Copy
+# Tính giá trị truyền thống tam xuất
+res2 = (mean_pre2 * mean_res1) / pre1
+
+# Áp dụng giá trị trung bình và trị tuyệt đối cho res2
+res2 = np.abs(res2)
+
+# Làm tròn giá trị res2 thành số nguyên
+res2 = np.round(res2).astype(int)
+
+return res2
+pre2 = [4, 5, 13, 19, 27, 37]
+res1 = [3, 11, 15, 17, 24, 35]
+pre1 = [4, 5, 7, 24, 27, 30]
+
+res2 = tam_xuat(pre2, res1, pre1)
+print("Giá trị res2:", res2)
+kết quả tính ra là: Giá trị res2: [77 61 44 13 11 10] ; nhưng tôi làm thủ công từng con số thì lại phải ra là: Giá trị res2: [4, 5, 28, 13, 24, 43]?  Xin lỗi vì sự nhầm lẫn. Tôi đã hiểu vấn đề gây ra sự không chính xác trong kết quả tính toán của hàm tam_xuat.
+
+Có một số điểm cần được sửa đổi trong hàm tam_xuat để đạt được kết quả như bạn mong muốn. Hãy sử dụng phiên bản cập nhật của hàm tam_xuat dưới đây:
