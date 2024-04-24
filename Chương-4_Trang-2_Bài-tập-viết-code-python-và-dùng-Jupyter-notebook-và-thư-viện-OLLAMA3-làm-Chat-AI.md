@@ -1,4 +1,4 @@
-# Bài tập viết code python và dùng Jupyter notebook và thư việc OLLAMA3 làm Chat AI
+# Bài tập viết code python và dùng Jupyter notebook và thư viện OLLAMA3 làm Chat AI
 
 ## Bước 1. Mở CMD gọi lệnh chạy Jupter notebook từ cmd
 
