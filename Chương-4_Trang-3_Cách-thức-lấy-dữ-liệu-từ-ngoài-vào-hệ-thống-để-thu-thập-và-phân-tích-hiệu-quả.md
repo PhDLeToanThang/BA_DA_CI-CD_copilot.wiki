@@ -153,7 +153,7 @@ To run this code in Jupyter, simply create a new notebook, paste the code into a
 Shift+Enter or clicking the "Run" button.
 ```
 
-# Những nghi ngại về khả năng thành công trong phương pháp dùng lập trình và WWeb crab lấy dữ liệu từ nguồn khác:
+# Những nghi ngại về khả năng thành công trong phương pháp dùng lập trình và Web scraping lấy dữ liệu từ nguồn khác:
 
 ```poe.com
 Hãy cho tôi biết nếu dùng python với thư viện beatiful soup thì tôi có thể truy cập và xử lý các dạng dữ liệu gì ? 
