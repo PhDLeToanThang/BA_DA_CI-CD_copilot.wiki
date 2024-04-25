@@ -153,3 +153,25 @@ To run this code in Jupyter, simply create a new notebook, paste the code into a
 clicking the "Run" button.
 ```
 
+# Những nghi ngại về khả năng thành công trong phương pháp dùng lập trình và WWeb crab lấy dữ liệu từ nguồn khác:
+
+```poe.com
+Hãy cho tôi biết nếu dùng python với thư viện beatiful soup thì tôi có thể truy cập và xử lý các dạng dữ liệu gì ? ví dụ: có lấy được các URL Html 5 có user, pass access controll, hoặc với dạng truy cập phải khai báo SQL connectring?
+```
+
+```Answer
+Với thư viện **BeautifulSoup trong Python**, bạn có thể truy cập và xử lý các dạng dữ liệu như HTML và XML. 
+BeautifulSoup cung cấp các công cụ mạnh mẽ để phân tích cú pháp và trích xuất thông tin từ các trang web và tài liệu XML.
+
+Đối với việc lấy các URL HTML5 có user, pass access control, bạn có thể sử dụng thư viện requests để gửi yêu cầu HTTP và nhận phản hồi từ server. Sau đó, bạn có thể sử dụng BeautifulSoup để phân tích cú pháp HTML và trích xuất thông tin cần thiết từ các trang web này. 
+Điều này cho phép bạn truy cập vào các phần tử HTML, thuộc tính và nội dung của chúng.
+
+Tuy nhiên, BeautifulSoup không được thiết kế để xử lý truy cập SQL connecting. 
+Để truy cập và xử lý dữ liệu từ cơ sở dữ liệu SQL, bạn có thể sử dụng thư viện như pymysql, psycopg2, hoặc sqlite3, 
+tùy thuộc vào loại cơ sở dữ liệu mà bạn đang sử dụng. 
+Các thư viện này cung cấp chức năng để thiết lập kết nối với cơ sở dữ liệu SQL và thực thi các truy vấn SQL để truy xuất và xử lý dữ liệu.
+
+Vì vậy, trong **trường hợp truy cập và xử lý dữ liệu từ cơ sở dữ liệu SQL**, 
+bạn cần sử dụng thư viện phù hợp như pymysql, psycopg2, hoặc sqlite3. 
+**BeautifulSoup sẽ chỉ giúp bạn phân tích cú pháp và truy cập vào dữ liệu HTML hoặc XML** từ các trang web.
+```
