@@ -282,21 +282,34 @@ Rất rễ lập trình phải không các bạn ?
 
 - Như vậy, theo hướng dẫn của Poe.com> PythonAIchat và các vấn đề kỹ năng sử dụng Python Notebook Jupyter tôi sửa thêm:
 
-![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/f760d48a-4dc0-493a-9755-d463b472d762)
+![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/b1c5b669-45ed-498b-9018-3b298d79fbb0)
 
 ```iptnb
 !pip install docx2txt
 !pip install PyPDF2
 !pip install pipeline
+!pip install transformers
 ```
 - Sau khi chạy run để cài thêm 
 
-![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/f0e274e3-5800-4772-9ee7-fc5e86282e98)
+![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/65a96135-9ee0-4615-bbcb-f7b68d18f33b)
 
+- Chú ý rằng: Chúng ta còn gặp nhiều debug lỗi khác tiếp theo, và vòng lặp liên tục là copy / paste vào poe.com > PythonAIChat hỏi đoạn code kèm đoạn lỗi cho tới khi tìm ra đoạn code lỗi cần sửa làm theo hướng dẫn của Poe.
+- Đoạn mã lỗi nhiều khi còn dài hơn 4000 ký tự được phép đưa vào màn chat AI, chúng ta còn phải lựa chọn đoạn lỗi từng đoạn để debug...
 
+ví dụ:  Sau khi chạy tôi thấy đoạn lỗi đầu tiên nói về gpt4, lập tức tôi thay thành ollama3 vì máy của tôi không có GPU, tiếp theo tôi chỉ copy 1 đoạn lỗi để hỏi, poe giải thích thật khó hiểu, tôi quyết định hỏi lại lỗi này và yêu cầu giải thích bằng tiếng việt.
 
+- Các debug càng ngày càng đi tới ngõ cụt, bản chất tham chiếu tới yêu cầu và mục đích của đoạn code không thảo mãn yêu cầu là chỉ học máy với dữ liệu Local, trong khi đoạn code lại debug ra việc phải kết nối API token key của huggingface.co trên internet cloud AI "
 
+![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/13f6c207-d29e-4411-a16f-823a50acee2c)
 
+- Sự kiên nhẫn debug và phát giác ra các vấn đề coding debug lại bắt chúng ta quay lại từ đầu:
 
+### "Hỏi lại poe.com để viết lại đoạn code tốt hơn 
+```sharemymind
+"Tư duy thay đổi và đặt nhận thức đúng sai trên nhiều giả định là một quá trình giúp chúng ta điều chỉnh câu hỏi một cách chính xác, nhằm đạt được mục đích và mục tiêu trong cuộc sống.
 
+Trong lĩnh vực lập trình, việc tiếp tục rèn luyện ý chí thông qua việc viết code là rất quan trọng. Tuy nhiên, sử dụng công cụ Co-pilot với AI/ML local có thể giúp tư duy thay đổi và tạo ra nhận thức nhanh chóng hơn. Điều này giúp chúng ta nhanh chóng nhận ra và sửa chữa các sai lầm, từ đó đạt được mục tiêu thành công nhanh hơn.
 
+PhD. Lê Toàn Thắng".
+```
