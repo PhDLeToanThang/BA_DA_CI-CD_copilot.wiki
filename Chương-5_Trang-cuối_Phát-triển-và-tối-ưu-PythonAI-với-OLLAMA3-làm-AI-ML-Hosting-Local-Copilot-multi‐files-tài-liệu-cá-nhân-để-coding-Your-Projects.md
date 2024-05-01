@@ -157,6 +157,144 @@ hãy chắt lọc và copy sang màn soạn code của python jupyter notebook �
 ![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/0fe57bb7-5e68-4c61-9988-2d90095f6f3d)
 
 
+- Sau khi copy và dán, chỉnh sửa commment trong đoạn code python, chúng ta cho chạy debug code:
+
+![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/a7b75b3e-a9d3-4200-b745-657685b9a0d5)
+
+- Bước tiếp theo là chọn lại poe.com > PythonAIChat để trao đổi co-pilot về các lỗi code:
+
+```poe.com 
+import pandas as pd
+import docx2txt
+import PyPDF2
+from transformers import pipeline
+from sklearn.feature_extraction.text import CountVectorizer
+from sklearn.naive_bayes import MultinomialNB
+
+class OLLAMA3:
+    def __init__(self):
+        self.llm_model = pipeline("text-generation", model="gpt4")
+        self.vectorizer = CountVectorizer()
+        self.classifier = MultinomialNB()
+    
+    def preprocess_text(self, text):
+        # Thực hiện tiền xử lý dữ liệu văn bản, ví dụ: loại bỏ stop words, chuyển đổi thành dạng vector...
+        # Trả về dữ liệu đã được tiền xử lý
+        pass
+    
+    def train_classifier(self, X, y):
+        # Huấn luyện mô hình phân loại dựa trên dữ liệu đã được tiền xử lý và nhãn tương ứng
+        pass
+    
+    def predict_class(self, X):
+        # Dự đoán nhãn của dữ liệu đầu vào bằng mô hình đã được huấn luyện
+        pass
+    
+    def process_file(self, file_path):
+        # Xử lý file đầu vào, ví dụ: chuyển đổi file docx, pdf thành văn bản thuần
+        # Trả về dữ liệu văn bản đã được xử lý
+        pass
+    
+    def chat_local(self, file_path):
+        # Quy trình xử lý và dự đoán nhãn từ file đầu vào
+        text = self.process_file(file_path)
+        preprocessed_text = self.preprocess_text(text)
+        predicted_class = self.predict_class(preprocessed_text)
+        return predicted_class
+
+#Xây dựng các phương thức chi tiết trong class OLLAMA3:
+#preprocess_text: thực hiện tiền xử lý dữ liệu văn bản như loại bỏ stop words, chuyển đổi thành dạng vector, v.v.
+#train_classifier: huấn luyện mô hình phân loại dựa trên dữ liệu đã được tiền xử lý và nhãn tương ứng.
+#predict_class: dự đoán nhãn của dữ liệu đầu vào bằng mô hình đã được huấn luyện.
+#process_file: xử lý file đầu vào, chẳng hạn chuyển đổi file docx, pdf thành văn bản thuần.
+#chat_local: quy trình xử lý và dự đoán nhãn từ file đầu vào.
+#Sử dụng model OLLAMA3 để chat local:
+
+ollama3_model = OLLAMA3()
+predicted_class = ollama3_model.chat_local(file_path)
+print(predicted_class)
+
+
+#Vui lòng lưu ý rằng đây chỉ là một khái niệm cơ bản về việc triển khai một model OLLAMA 3 trong Jupyter Notebook. Việc xây dựng một hệ thống hoàn chỉHệ thống OLLAMA 3 hoặc GPT 4 là một hệ thống phức tạp và yêu cầu kiến thức sâu về xử lý ngôn ngữ tự nhiên (NLP) và học máy. Để triển khai một hệ thống như vậy trong Python Jupyter Notebook, bạn cần sử dụng các thư viện và công nghệ phù hợp. Dưới đây là một hướng dẫn cơ bản về cách bạn có thể tiếp cận việc này:
+#Cài đặt thư viện và công nghệ:
+#Sử dụng thư viện transformers để sử dụng mô hình ngôn ngữ GPT 4.
+#Sử dụng thư viện textract để trích xuất văn bản từ các file docx, pdf, csv, excel.
+#Import các thư viện và tạo một class cho model OLLAMA 3:
+
+from transformers import pipeline
+import textract
+
+class OLLAMA3:
+    def __init__(self):
+        self.llm_model = pipeline("text-generation", model="gpt4")
+    
+    def process_file(self, file_path):
+        # Xử lý file đầu vào, ví dụ: trích xuất văn bản từ file docx, pdf, csv, excel
+        text = ""
+        if file_path.endswith(".docx"):
+            text = textract.process(file_path).decode("utf-8")
+        elif file_path.endswith(".pdf"):
+            text = textract.process(file_path).decode("utf-8")
+        elif file_path.endswith(".csv"):
+            # Xử lý file csv theo nhu cầu của bạn
+            pass
+        elif file_path.endswith(".xlsx"):
+            # Xử lý file excel theo nhu cầu của bạn
+            pass
+        return text
+    
+    def chat_local(self, file_path):
+        # Quy trình xử lý và dự đoán từ file đầu vào
+        text = self.process_file(file_path)
+        generated_text = self.llm_model(text)
+        return generated_text
+
+#Xây dựng các phương thức chi tiết trong class OLLAMA3:
+#process_file: xử lý file đầu vào, ví dụ: trích xuất văn bản từ file docx, pdf, csv, excel.
+#chat_local: quy trình xử lý và dự đoán từ file đầu vào.
+#Sử dụng model OLLAMA3 để chat local:
+
+ollama3_model = OLLAMA3()
+generated_text = ollama3_model.chat_local(file_path)
+print(generated_text)
+
+sau khi run tôi lại gặp lỗi sau:
+
+---------------------------------------------------------------------------
+ModuleNotFoundError                       Traceback (most recent call last)
+Cell In[1], line 2
+      1 import pandas as pd
+----> 2 import docx2txt
+      3 import PyPDF2
+      4 from transformers import pipeline
+
+ModuleNotFoundError: No module named 'docx2txt'
+```
+
+Poe.com > PythonAIchat ngay lập tức trả lời là hãy cài thêm 
+```python
+pip install docx2txt
+```
+
+![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/4db4f487-5d71-485c-8eca-8226ecc1d9b5)
+
+Rất rễ lập trình phải không các bạn ?
+
+- Như vậy, theo hướng dẫn của Poe.com> PythonAIchat và các vấn đề kỹ năng sử dụng Python Notebook Jupyter tôi sửa thêm:
+
+![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/f760d48a-4dc0-493a-9755-d463b472d762)
+
+```iptnb
+!pip install docx2txt
+!pip install PyPDF2
+!pip install pipeline
+```
+- Sau khi chạy run để cài thêm 
+
+![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/f0e274e3-5800-4772-9ee7-fc5e86282e98)
+
+
+
 
 
 
