@@ -1,0 +1,164 @@
+Trong các chương 3 và 4 của cuốn sách, chúng ta sẽ học về việc xây dựng thuật toán và quy trình BPMN để giải quyết các vấn đề xử lý CSDL, thiết kế và phân tích dữ liệu trong các dự án của chúng ta.
+
+Bây giờ chúng ta có cơ hội mạnh mẽ hơn bao giờ hết để xây dựng, thiết kế và phát triển các mô hình học máy AI/ML cho cá nhân hoặc tổ chức của chúng ta. Chúng ta sử dụng mô hình máy học OLLAMA 3, tương đương với ChatGPT 3.5/4 hoặc GPT 5, để ngoại suy và nội suy các phương pháp xử lý dữ liệu Neural Network, ETL, HTML Parse, Web Scraping và nhiều phương pháp phân tích dữ liệu khác nhau. Các phương pháp này linh hoạt và giúp chúng ta thu thập dữ liệu chính xác, dự báo và điều chỉnh PKI nhanh hơn so với mô hình lập báo cáo truyền thống.
+
+# Chương 5 tập trung vào phát triển và tối ưu PythonAI với OLLAMA3 như một công cụ hỗ trợ AI/ML địa phương để lập tài liệu đa tệp cho các dự án lập trình của bạn.
+
+### Phát triển và tối ưu PythonAI với OLLAMA3 làm AI/ML Hosting Local Copilot multi-files tài liệu cá nhân để lập trình hoá dự án:
+
+Thực tế lời giải của vấn đề này ở thời đại toàn là AI/ML sẵn có thì vẫn là dùng AI/ML "tốt" có sẵn, chi phí thấp để xây dựng lên tư duy giám làm giám nghĩ giám thực hiện tự thân bạn thúc đẩy :) 
+
+-> Truy cập poe.com > chọn PythonAIChat 👍 
+```peo.com
+Trong python jupyter notebook làm sao tôi có thể viết model ollama3 để có thể cho phép upload các files docx, pdf, csv, excel 
+để máy học theo mô hình LLM local tương đương OLLAMA 3 hoặc GPT 4 có thể phân tích và chat local ?
+```
+- Câu trả lời:
+
+```
+Để viết một model OLLAMA 3 trong Jupyter Notebook để cho phép upload các file docx, pdf, csv, excel và thực hiện máy học dựa trên mô hình LLM local, bạn cần sử dụng các thư viện phù hợp và xây dựng quy trình xử lý dữ liệu. Dưới đây là một ví dụ về cách bạn có thể tiếp cận vấn đề này:
+
+1. Cài đặt các thư viện cần thiết:
+   - pandas: để xử lý dữ liệu trong các file csv và excel.
+   - docx2txt: để chuyển đổi file docx thành văn bản thuần.
+   - PyPDF2: để trích xuất văn bản từ file pdf.
+   - transformers: để sử dụng mô hình ngôn ngữ LLM (Language Model).
+   - sklearn: để tiền xử lý dữ liệu và huấn luyện mô hình máy học.
+
+2. Import các thư viện và tạo một class cho model OLLAMA 3:
+```python
+import pandas as pd
+import docx2txt
+import PyPDF2
+from transformers import pipeline
+from sklearn.feature_extraction.text import CountVectorizer
+from sklearn.naive_bayes import MultinomialNB
+
+class OLLAMA3:
+    def __init__(self):
+        self.llm_model = pipeline("text-generation", model="gpt4")
+        self.vectorizer = CountVectorizer()
+        self.classifier = MultinomialNB()
+    
+    def preprocess_text(self, text):
+        # Thực hiện tiền xử lý dữ liệu văn bản, ví dụ: loại bỏ stop words, chuyển đổi thành dạng vector...
+        # Trả về dữ liệu đã được tiền xử lý
+        pass
+    
+    def train_classifier(self, X, y):
+        # Huấn luyện mô hình phân loại dựa trên dữ liệu đã được tiền xử lý và nhãn tương ứng
+        pass
+    
+    def predict_class(self, X):
+        # Dự đoán nhãn của dữ liệu đầu vào bằng mô hình đã được huấn luyện
+        pass
+    
+    def process_file(self, file_path):
+        # Xử lý file đầu vào, ví dụ: chuyển đổi file docx, pdf thành văn bản thuần
+        # Trả về dữ liệu văn bản đã được xử lý
+        pass
+    
+    def chat_local(self, file_path):
+        # Quy trình xử lý và dự đoán nhãn từ file đầu vào
+        text = self.process_file(file_path)
+        preprocessed_text = self.preprocess_text(text)
+        predicted_class = self.predict_class(preprocessed_text)
+        return predicted_class
+```
+
+3. Xây dựng các phương thức chi tiết trong class OLLAMA3:
+   - preprocess_text: thực hiện tiền xử lý dữ liệu văn bản như loại bỏ stop words, chuyển đổi thành dạng vector, v.v.
+   - train_classifier: huấn luyện mô hình phân loại dựa trên dữ liệu đã được tiền xử lý và nhãn tương ứng.
+   - predict_class: dự đoán nhãn của dữ liệu đầu vào bằng mô hình đã được huấn luyện.
+   - process_file: xử lý file đầu vào, chẳng hạn chuyển đổi file docx, pdf thành văn bản thuần.
+   - chat_local: quy trình xử lý và dự đoán nhãn từ file đầu vào.
+
+4. Sử dụng model OLLAMA3 để chat local:
+```python
+ollama3_model = OLLAMA3()
+predicted_class = ollama3_model.chat_local(file_path)
+print(predicted_class)
+```
+
+Vui lòng lưu ý rằng đây chỉ là một khái niệm cơ bản về việc triển khai một model OLLAMA 3 trong Jupyter Notebook. Việc xây dựng một hệ thống hoàn chỉHệ thống OLLAMA 3 hoặc GPT 4 là một hệ thống phức tạp và yêu cầu kiến thức sâu về xử lý ngôn ngữ tự nhiên (NLP) và học máy. Để triển khai một hệ thống như vậy trong Python Jupyter Notebook, bạn cần sử dụng các thư viện và công nghệ phù hợp. Dưới đây là một hướng dẫn cơ bản về cách bạn có thể tiếp cận việc này:
+
+1. Cài đặt thư viện và công nghệ:
+   - Sử dụng thư viện `transformers` để sử dụng mô hình ngôn ngữ GPT 4.
+   - Sử dụng thư viện `textract` để trích xuất văn bản từ các file docx, pdf, csv, excel.
+
+2. Import các thư viện và tạo một class cho model OLLAMA 3:
+```python
+from transformers import pipeline
+import textract
+
+class OLLAMA3:
+    def __init__(self):
+        self.llm_model = pipeline("text-generation", model="gpt4")
+    
+    def process_file(self, file_path):
+        # Xử lý file đầu vào, ví dụ: trích xuất văn bản từ file docx, pdf, csv, excel
+        text = ""
+        if file_path.endswith(".docx"):
+            text = textract.process(file_path).decode("utf-8")
+        elif file_path.endswith(".pdf"):
+            text = textract.process(file_path).decode("utf-8")
+        elif file_path.endswith(".csv"):
+            # Xử lý file csv theo nhu cầu của bạn
+            pass
+        elif file_path.endswith(".xlsx"):
+            # Xử lý file excel theo nhu cầu của bạn
+            pass
+        return text
+    
+    def chat_local(self, file_path):
+        # Quy trình xử lý và dự đoán từ file đầu vào
+        text = self.process_file(file_path)
+        generated_text = self.llm_model(text)
+        return generated_text
+```
+
+3. Xây dựng các phương thức chi tiết trong class OLLAMA3:
+   - process_file: xử lý file đầu vào, ví dụ: trích xuất văn bản từ file docx, pdf, csv, excel.
+   - chat_local: quy trình xử lý và dự đoán từ file đầu vào.
+
+4. Sử dụng model OLLAMA3 để chat local:
+```python
+ollama3_model = OLLAMA3()
+generated_text = ollama3_model.chat_local(file_path)
+print(generated_text)
+```
+
+Lưu ý rằng: việc triển khai một hệ thống OLLAMA 3 hoặc GPT 4 trong Python Jupyter Notebook là một nhiệm vụ phức tạp và yêu cầu hiểu biết sâu về NLP và học máy. Hướng dẫn trên chỉ cung cấp một khung cơ bản để bạn bắt đầu, và bạn sẽ cần nghiên cứu thêm và tùy chỉnh theo nhu cầu cụ thể của dự án của mình.
+
+
+# Bài tập thực hành cuối: Hãy xây dựng cho mình một AI/ML viết code pythonAI trên python 3.11 jupyter Notebook
+
+_Kịch bản:_
+- Hãy phát triển và tối ưu PythonAI với OLLAMA3 làm AI/ML Hosting Local Copilot multi-files tài liệu cá nhân để lập trình hoá dự án
+- Trong python jupyter notebook làm sao tôi có thể viết model ollama3 để có thể cho phép upload các files docx, pdf, csv, excel để máy học theo mô hình LLM local tương đương OLLAMA 3 hoặc GPT 4 có thể phân tích và chat local?
+
+_Ví dụ của Giảng viên:_
+
+- Mở python3.11 notebook jupyter bằng lệnh cmd /admin
+
+![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/030b6884-7c52-46fd-a83c-d2ede1851b1a)
+
+- Mở thêm 1 tab trên trình duyệt web và truy cập https://poe.com đăng ký hoặc đăng nhập bằng tài khoản cá nhân: chọn PythonAIChat và đặt câu hỏi
+
+![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/162f1228-e0f8-4347-8d89-5fae0cda4842)
+
+- Tiếp theo câu trả lời của poe.com > pythonAIChat hãy đọc kỹ câu trả lời và chọn các lỗi dung liên quan hướng dẫn coding copilot
+hãy chắt lọc và copy sang màn soạn code của python jupyter notebook để làm hàm mẫu , debug và chạy test kiểm tra
+
+![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/160e8f22-951d-46ce-adda-d90be9a4a331)
+
+- Lưu ý rằng: ở màn chat poe.com sẽ có lẫn cả code và các lời giải thích để bạn hiểu, còn việc ở màn soạn code python 3.11 notebook sẽ phải chắt lọc và đưa hàm vào, nếu muốn chèn giải thích thì phải thêm các dấu # ở đâu câu.
+
+![image](https://github.com/PhDLeToanThang/BA_DA_CI-CD_copilot/assets/106635733/0fe57bb7-5e68-4c61-9988-2d90095f6f3d)
+
+
+
+
+
+
+
