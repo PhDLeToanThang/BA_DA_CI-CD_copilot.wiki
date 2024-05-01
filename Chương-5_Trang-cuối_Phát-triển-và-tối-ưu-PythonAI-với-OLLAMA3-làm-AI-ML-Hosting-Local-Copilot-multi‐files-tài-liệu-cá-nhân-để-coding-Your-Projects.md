@@ -307,9 +307,12 @@ ví dụ:  Sau khi chạy tôi thấy đoạn lỗi đầu tiên nói về gpt4,
 
 ### "Hỏi lại poe.com để viết lại đoạn code tốt hơn 
 ```sharemymind
-"Tư duy thay đổi và đặt nhận thức đúng sai trên nhiều giả định là một quá trình giúp chúng ta điều chỉnh câu hỏi một cách chính xác, nhằm đạt được mục đích và mục tiêu trong cuộc sống.
+"Tư duy thay đổi và đặt nhận thức đúng sai trên nhiều giả định là một quá trình giúp chúng ta điều chỉnh câu hỏi 
+một cách chính xác, nhằm đạt được mục đích và mục tiêu trong cuộc sống.
 
-Trong lĩnh vực lập trình, việc tiếp tục rèn luyện ý chí thông qua việc viết code là rất quan trọng. Tuy nhiên, sử dụng công cụ Co-pilot với AI/ML local có thể giúp tư duy thay đổi và tạo ra nhận thức nhanh chóng hơn. Điều này giúp chúng ta nhanh chóng nhận ra và sửa chữa các sai lầm, từ đó đạt được mục tiêu thành công nhanh hơn.
+Trong lĩnh vực lập trình, việc tiếp tục rèn luyện ý chí thông qua việc viết code là rất quan trọng. 
+Tuy nhiên, sử dụng công cụ Co-pilot với AI/ML local có thể giúp tư duy thay đổi và tạo ra nhận thức nhanh chóng hơn. 
+Điều này giúp chúng ta nhanh chóng nhận ra và sửa chữa các sai lầm, từ đó đạt được mục tiêu thành công nhanh hơn.
 
 PhD. Lê Toàn Thắng".
 ```
