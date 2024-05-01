@@ -456,3 +456,14 @@ Hy vọng rằng ví dụ này sẽ giúp bạn sửa lỗi và tiếp tục s�
 - Lưu ý: với câu hỏi của tôi "có thể giải thích sample hoặc nội dung của 2 file trên là gì để tôi có thể chỉ định cụ thể 2 file báo lỗi?"  thì poe đã trả lời thêm cả việc giải thuyết sẽ cần thêm "Để sửa lỗi này, bạn cần cung cấp một cách để tải mô hình OLLAMA3 từ file local và gán nó cho biến 'loaded_model'. Bạn có thể sử dụng các thư viện hoặc phương pháp tải mô hình OLLAMA3 cụ thể mà bạn đã tải xuống và lưu trữ.
 
 Ví dụ, nếu bạn đã tải xuống mô hình OLLAMA3 từ Hugging Face và lưu nó dưới dạng file .pt, bạn có thể sử dụng thư viện torch để tải mô hình".
+
+
+
+** Lời kết:**
+
+Tư duy thay đổi và đặt nhận thức đúng sai trên nhiều giả định là một quá trình giúp chúng ta điều chỉnh câu hỏi  một cách chính xác, nhằm đạt được mục đích và mục tiêu trong cuộc sống.
+ 
+Trong lĩnh vực lập trình, việc tiếp tục rèn luyện ý chí thông qua việc viết code là rất quan trọng. 
+Tuy nhiên, sử dụng công cụ Co-pilot với AI/ML local có thể giúp tư duy thay đổi và tạo ra nhận thức nhanh chóng hơn. 
+Điều này giúp chúng ta nhanh chóng nhận ra và sửa chữa các sai lầm, từ đó đạt được mục tiêu thành công nhanh hơn.
+> PhD. Lê Toàn Thắng.
